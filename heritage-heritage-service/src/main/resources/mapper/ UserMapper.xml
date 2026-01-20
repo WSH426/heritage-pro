@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.aysf.dao.UserDao">
+
+    <!-- 基础列 -->
+    <sql id="Base_Column_List">
+        id, user_id, username, password, phone, email, real_name, id_card,
+        status, role_type, avatar, create_time, update_time, is_delete
+    </sql>
+
+    <!-- 修改密码 -->
+    <update id="updatePassword">
+        UPDATE users
+        SET password = #{newPassword}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 根据用户名查询 -->
+    <select id="selectByUsername" resultType="org.aysf.entity.UserEntity">
+        SELECT * FROM users WHERE username = #{username}
+    </select>
+
+    <!-- 根据主键ID查询 -->
+    <select id="selectById" resultType="org.aysf.entity.UserEntity">
+        SELECT * FROM users WHERE id = #{id}
+    </select>
+
+    <!-- 根据user_id查询 -->
+    <select id="selectByUserId" resultType="org.aysf.entity.UserEntity">
+        SELECT * FROM users WHERE user_id = #{userId}
+    </select>
+
+    <!-- 根据手机号查询 -->
+    <select id="selectByPhone" resultType="org.aysf.entity.UserEntity">
+        SELECT * FROM users WHERE phone = #{phone}
+    </select>
+
+    <!-- 根据角色类型查询 -->
+    <select id="selectByRoleType" resultType="org.aysf.entity.UserEntity">
+        SELECT * FROM users WHERE role_type = #{roleType}
+    </select>
+
+    <!-- 查询所有未删除用户 -->
+    <select id="listAll" resultType="org.aysf.entity.UserEntity">
+        SELECT <include refid="Base_Column_List"/>
+        FROM users
+        WHERE is_delete = 0
+    </select>
+    <select id="countAll" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM users
+    </select>
+
+    <!-- 逻辑删除 -->
+    <update id="deleteUserLogically">
+        UPDATE users SET is_delete = 1 WHERE user_id = #{userId}
+    </update>
+
+    <!-- 根据user_id更新用户信息（安全去掉多余逗号） -->
+    <update id="updateByUserId">
+        UPDATE users
+        <set>
+            <trim suffixOverrides=",">
+                <if test="username != null">username = #{username},</if>
+                <if test="password != null">password = #{password},</if>
+                <if test="phone != null">phone = #{phone},</if>
+                <if test="email != null">email = #{email},</if>
+                <if test="realName != null">real_name = #{realName},</if>
+                <if test="idCard != null">id_card = #{idCard},</if>
+                <if test="status != null">status = #{status},</if>
+                <if test="roleType != null">role_type = #{roleType},</if>
+                <if test="avatar != null">avatar = #{avatar},</if>
+                update_time = NOW()
+            </trim>
+        </set>
+        WHERE user_id = #{userId} AND is_delete = 0
+    </update>
+    <update id="update">
+        UPDATE users
+        <set>
+            <trim suffixOverrides=",">
+                <if test="username != null">username = #{username},</if>
+                <if test="phone != null">phone = #{phone},</if>
+                <if test="email != null">email = #{email},</if>
+                <if test="realName != null">real_name = #{realName},</if>
+                <if test="status != null">status = #{status},</if>
+                <if test="idCard != null">id_card = #{idCard},</if>
+                <if test="roleType != null">role_type = #{roleType},</if>
+                <if test="avatar != null">avatar = #{avatar},</if>
+                update_time = NOW()
+            </trim>
+        </set>
+        WHERE user_id = #{userId}
+    </update>
+    <update id="updateRoleType">
+        UPDATE users
+        SET role_type = #{roleType}
+        WHERE user_id = #{userId}
+    </update>
+
+</mapper>

@@ -1,0 +1,1270 @@
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+Maven home: E:\apache-maven-3.9.9-bin
+Java version: 17.0.13, vendor: Amazon.com Inc., runtime: C:\Users\华为\.jdks\corretto-17.0.13
+Default locale: zh_CN, platform encoding: GBK
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+[DEBUG] Created new class realm maven.api
+[DEBUG] Importing foreign packages into class realm maven.api
+[DEBUG]   Imported: javax.annotation.* < plexus.core
+[DEBUG]   Imported: javax.annotation.security.* < plexus.core
+[DEBUG]   Imported: javax.inject.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.artifact < plexus.core
+[DEBUG]   Imported: org.apache.maven.classrealm < plexus.core
+[DEBUG]   Imported: org.apache.maven.cli < plexus.core
+[DEBUG]   Imported: org.apache.maven.configuration < plexus.core
+[DEBUG]   Imported: org.apache.maven.exception < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution.scope < plexus.core
+[DEBUG]   Imported: org.apache.maven.graph < plexus.core
+[DEBUG]   Imported: org.apache.maven.lifecycle < plexus.core
+[DEBUG]   Imported: org.apache.maven.model < plexus.core
+[DEBUG]   Imported: org.apache.maven.monitor < plexus.core
+[DEBUG]   Imported: org.apache.maven.plugin < plexus.core
+[DEBUG]   Imported: org.apache.maven.profiles < plexus.core
+[DEBUG]   Imported: org.apache.maven.project < plexus.core
+[DEBUG]   Imported: org.apache.maven.reporting < plexus.core
+[DEBUG]   Imported: org.apache.maven.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.rtinfo < plexus.core
+[DEBUG]   Imported: org.apache.maven.settings < plexus.core
+[DEBUG]   Imported: org.apache.maven.toolchain < plexus.core
+[DEBUG]   Imported: org.apache.maven.usability < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authentication < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authorization < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.events < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.observers < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.proxy < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.resource < plexus.core
+[DEBUG]   Imported: org.codehaus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.* < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.component < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.configuration < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.container < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.context < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.lifecycle < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.logging < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.personality < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.Xpp3Dom < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParser < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParserException < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlSerializer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.* < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.artifact < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.collection < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.deployment < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.graph < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.installation < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.internal.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.metadata < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.repository < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.resolution < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.spi < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.transfer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.util < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.version < plexus.core
+[DEBUG]   Imported: org.fusesource.jansi.* < plexus.core
+[DEBUG]   Imported: org.slf4j.* < plexus.core
+[DEBUG]   Imported: org.slf4j.event.* < plexus.core
+[DEBUG]   Imported: org.slf4j.helpers.* < plexus.core
+[DEBUG]   Imported: org.slf4j.spi.* < plexus.core
+[DEBUG] Populating class realm maven.api
+[DEBUG] Created adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[INFO] Error stacktraces are turned on.
+[DEBUG] Message scheme: color
+[DEBUG] Message styles: debug info warning error success failure strong mojo project
+[DEBUG] Reading global settings from E:\apache-maven-3.9.9-bin\conf\settings.xml
+[DEBUG] Reading user settings from C:\Users\华为\.m2\settings.xml
+[DEBUG] Reading global toolchains from E:\apache-maven-3.9.9-bin\conf\toolchains.xml
+[DEBUG] Reading user toolchains from C:\Users\华为\.m2\toolchains.xml
+[DEBUG] Using local repository at E:\mvn_resp
+[DEBUG] Using manager EnhancedLocalRepositoryManager with priority 10.0 for E:\mvn_resp
+[INFO] Scanning for projects...
+[DEBUG] Creating adapter using nameMapper 'gav' and factory 'rwlock-local'
+[DEBUG] Using mirror alimaven (http://maven.aliyun.com/nexus/content/groups/public/) for central (https://repo.maven.apache.org/maven2).
+[DEBUG] Extension realms for project edu.aysf:heritage:pom:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-starter-parent:pom:3.3.0: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-dependencies:pom:3.3.0: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project edu.aysf:heritage-common:jar:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project edu.aysf:heritage-user-service:jar:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project edu.aysf:heritage-heritage-service:jar:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project edu.aysf:heritage-artist-service:jar:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project edu.aysf:heritage-resource-service:jar:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] === REACTOR BUILD PLAN ================================================
+[DEBUG] Project: edu.aysf:heritage-user-service:jar:1.0-SNAPSHOT
+[DEBUG] Tasks:   [clean, compile]
+[DEBUG] Style:   Regular
+[DEBUG] =======================================================================
+[INFO] 
+[INFO] -------------------< edu.aysf:heritage-user-service >-------------------
+[INFO] Building heritage-user-service 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] === PROJECT BUILD PLAN ================================================
+[DEBUG] Project:       edu.aysf:heritage-user-service:1.0-SNAPSHOT
+[DEBUG] Dependencies (collect): []
+[DEBUG] Dependencies (resolve): [compile]
+[DEBUG] Repositories (dependencies): [alimaven (http://maven.aliyun.com/nexus/content/groups/public/, default, releases)]
+[DEBUG] Repositories (plugins)     : [alimaven (http://maven.aliyun.com/nexus/content/groups/public/, default, releases)]
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-clean-plugin:3.3.2:clean (default-clean)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <directory default-value="${project.build.directory}"/>
+  <excludeDefaultDirectories default-value="false">${maven.clean.excludeDefaultDirectories}</excludeDefaultDirectories>
+  <failOnError default-value="true">${maven.clean.failOnError}</failOnError>
+  <fast default-value="false">${maven.clean.fast}</fast>
+  <fastDir>${maven.clean.fastDir}</fastDir>
+  <fastMode default-value="background">${maven.clean.fastMode}</fastMode>
+  <followSymLinks default-value="false">${maven.clean.followSymLinks}</followSymLinks>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <reportDirectory default-value="${project.build.outputDirectory}"/>
+  <retryOnError default-value="true">${maven.clean.retryOnError}</retryOnError>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.clean.skip}</skip>
+  <testOutputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <verbose>${maven.clean.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources (default-resources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <addDefaultExcludes default-value="true"/>
+  <buildFilters default-value="${project.build.filters}"/>
+  <delimiters>
+    <delimiter>@</delimiter>
+  </delimiters>
+  <encoding default-value="${project.build.sourceEncoding}"/>
+  <escapeWindowsPaths default-value="true"/>
+  <fileNameFiltering default-value="false"/>
+  <includeEmptyDirs default-value="false"/>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <overwrite default-value="false"/>
+  <project default-value="${project}"/>
+  <propertiesEncoding>UTF-8</propertiesEncoding>
+  <resources default-value="${project.resources}"/>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.resources.skip}</skip>
+  <supportMultiLineFiltering default-value="false"/>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true">false</useDefaultDelimiters>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <annotationProcessorPathsUseDepMgmt default-value="false"/>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compilePath default-value="${project.compileClasspathElements}"/>
+  <compileSourceRoots default-value="${project.compileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <createMissingPackageInfoClass default-value="true">${maven.compiler.createMissingPackageInfoClass}</createMissingPackageInfoClass>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debugFileName default-value="javac"/>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <enablePreview default-value="false">${maven.compiler.enablePreview}</enablePreview>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <fileExtensions default-value="class,jar"/>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <forceLegacyJavacApi default-value="false">${maven.compiler.forceLegacyJavacApi}</forceLegacyJavacApi>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedSourcesDirectory default-value="${project.build.directory}/generated-sources/annotations"/>
+  <implicit>${maven.compiler.implicit}</implicit>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.outputDirectory}">${maven.compiler.outputDirectory}</outputDirectory>
+  <outputTimestamp default-value="${project.build.outputTimestamp}"/>
+  <parameters default-value="false">true</parameters>
+  <proc>${maven.compiler.proc}</proc>
+  <project default-value="${project}"/>
+  <projectArtifact default-value="${project.artifact}"/>
+  <release>${maven.compiler.release}</release>
+  <session default-value="${session}"/>
+  <showCompilationChanges default-value="false">${maven.compiler.showCompilationChanges}</showCompilationChanges>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="true">${maven.compiler.showWarnings}</showWarnings>
+  <skipMain>${maven.main.skip}</skipMain>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.8">${maven.compiler.source}</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.8">${maven.compiler.target}</target>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] =======================================================================
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=1428700, ConflictMarker.markTime=530000, ConflictMarker.nodeCount=452, ConflictIdSorter.graphTime=1075200, ConflictIdSorter.topsortTime=497700, ConflictIdSorter.conflictIdCount=185, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=17913500, ConflictResolver.conflictItemCount=394, DfDependencyCollector.collectTime=1003061200, DfDependencyCollector.transformTime=23441600}
+[DEBUG] edu.aysf:heritage-user-service:jar:1.0-SNAPSHOT
+[DEBUG]    org.springframework.boot:spring-boot-starter-webflux:jar:3.3.0:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]          org.springframework.boot:spring-boot:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]             org.springframework:spring-context:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]                org.springframework:spring-expression:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]          org.springframework.boot:spring-boot-starter-logging:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]             ch.qos.logback:logback-classic:jar:1.5.6:compile (version managed from 1.5.6)
+[DEBUG]                ch.qos.logback:logback-core:jar:1.5.6:compile (version managed from 1.5.6)
+[DEBUG]             org.apache.logging.log4j:log4j-to-slf4j:jar:2.23.1:compile (version managed from 2.23.1)
+[DEBUG]                org.apache.logging.log4j:log4j-api:jar:2.23.1:compile (version managed from 2.23.1)
+[DEBUG]             org.slf4j:jul-to-slf4j:jar:2.0.13:compile (version managed from 2.0.13)
+[DEBUG]          org.yaml:snakeyaml:jar:2.2:compile (version managed from 2.2)
+[DEBUG]       org.springframework.boot:spring-boot-starter-json:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.17.1:compile (version managed from 2.17.1)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.17.1:compile (version managed from 2.17.1)
+[DEBUG]          com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.17.1:compile (version managed from 2.17.1)
+[DEBUG]       org.springframework.boot:spring-boot-starter-reactor-netty:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]          io.projectreactor.netty:reactor-netty-http:jar:1.1.19:compile (version managed from 1.1.19)
+[DEBUG]             io.netty:netty-codec-http:jar:4.1.110.Final:compile (version managed from 4.1.109.Final)
+[DEBUG]             io.netty:netty-codec-http2:jar:4.1.110.Final:compile (version managed from 4.1.109.Final)
+[DEBUG]             io.netty:netty-resolver-dns:jar:4.1.110.Final:compile (version managed from 4.1.109.Final)
+[DEBUG]                io.netty:netty-codec-dns:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]             io.netty:netty-resolver-dns-native-macos:jar:osx-x86_64:4.1.110.Final:compile (version managed from 4.1.109.Final)
+[DEBUG]                io.netty:netty-resolver-dns-classes-macos:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]             io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.110.Final:compile (version managed from 4.1.109.Final)
+[DEBUG]                io.netty:netty-transport-classes-epoll:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]             io.projectreactor.netty:reactor-netty-core:jar:1.1.19:compile (version managed from 1.1.19)
+[DEBUG]                io.netty:netty-handler-proxy:jar:4.1.110.Final:compile (version managed from 4.1.109.Final)
+[DEBUG]                   io.netty:netty-codec-socks:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]       org.springframework:spring-web:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]          org.springframework:spring-beans:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]          io.micrometer:micrometer-observation:jar:1.13.0:compile (version managed from 1.12.6)
+[DEBUG]             io.micrometer:micrometer-commons:jar:1.13.0:compile (version managed from 1.13.0)
+[DEBUG]       org.springframework:spring-webflux:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]          io.projectreactor:reactor-core:jar:3.6.6:compile (version managed from 3.6.6)
+[DEBUG]             org.reactivestreams:reactive-streams:jar:1.0.4:compile (version managed from 1.0.4)
+[DEBUG]    edu.aysf:heritage-common:jar:1.0-SNAPSHOT:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter-validation:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.24:compile (version managed from 10.1.24)
+[DEBUG]          org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (version managed from 8.0.1.Final)
+[DEBUG]             jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (version managed from 3.0.2)
+[DEBUG]             org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (version managed from 3.4.3.Final)
+[DEBUG]             com.fasterxml:classmate:jar:1.7.0:compile (version managed from 1.5.1)
+[DEBUG]    com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:jar:2023.0.1.0:compile
+[DEBUG]       com.alibaba.cloud:spring-cloud-alibaba-commons:jar:2023.0.1.0:compile (version managed from 2023.0.1.0)
+[DEBUG]       com.alibaba.nacos:nacos-client:jar:2.3.2:compile (version managed from 2.3.2)
+[DEBUG]          com.alibaba.nacos:nacos-auth-plugin:jar:2.3.2:compile
+[DEBUG]          com.alibaba.nacos:nacos-encryption-plugin:jar:2.3.2:compile
+[DEBUG]          commons-codec:commons-codec:jar:1.16.1:compile (version managed from 1.15)
+[DEBUG]          com.fasterxml.jackson.core:jackson-core:jar:2.17.1:compile (version managed from 2.13.5)
+[DEBUG]          org.apache.httpcomponents:httpasyncclient:jar:4.1.5:compile (version managed from 4.1.5) (exclusions managed from [commons-logging:commons-logging:*:*])
+[DEBUG]             org.apache.httpcomponents:httpcore-nio:jar:4.4.16:compile (version managed from 4.4.15)
+[DEBUG]             org.apache.httpcomponents:httpclient:jar:4.5.13:compile
+[DEBUG]          org.apache.httpcomponents:httpcore:jar:4.4.16:compile (version managed from 4.4.16)
+[DEBUG]          io.prometheus:simpleclient:jar:0.16.0:compile (version managed from 0.15.0)
+[DEBUG]             io.prometheus:simpleclient_tracer_otel:jar:0.16.0:compile (version managed from 0.16.0)
+[DEBUG]                io.prometheus:simpleclient_tracer_common:jar:0.16.0:compile (version managed from 0.16.0)
+[DEBUG]             io.prometheus:simpleclient_tracer_otel_agent:jar:0.16.0:compile (version managed from 0.16.0)
+[DEBUG]          io.micrometer:micrometer-core:jar:1.13.0:compile (version managed from 1.9.17)
+[DEBUG]             org.hdrhistogram:HdrHistogram:jar:2.2.1:runtime
+[DEBUG]             org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[DEBUG]       com.alibaba.spring:spring-context-support:jar:1.0.11:compile (version managed from 1.0.11)
+[DEBUG]       org.springframework.cloud:spring-cloud-commons:jar:4.1.2:compile (version managed from 4.1.2)
+[DEBUG]          org.springframework.security:spring-security-crypto:jar:6.3.0:compile (version managed from 6.2.3)
+[DEBUG]       org.springframework.cloud:spring-cloud-context:jar:4.1.2:compile (version managed from 4.1.2)
+[DEBUG]    com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-config:jar:2023.0.1.0:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:2.0.13:compile (version managed from 2.0.12)
+[DEBUG]       jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (version managed from 2.1.1)
+[DEBUG]    com.alibaba.cloud:spring-cloud-starter-alibaba-sentinel:jar:2023.0.1.0:compile
+[DEBUG]       com.alibaba.csp:sentinel-transport-simple-http:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]          com.alibaba.csp:sentinel-transport-common:jar:1.8.6:compile
+[DEBUG]             com.alibaba.csp:sentinel-datasource-extension:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]             com.alibaba:fastjson:jar:1.2.83_noneautotype:compile
+[DEBUG]       com.alibaba.csp:sentinel-annotation-aspectj:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]          com.alibaba.csp:sentinel-core:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]          org.aspectj:aspectjweaver:jar:1.9.22:compile (version managed from 1.9.2)
+[DEBUG]       com.alibaba.cloud:spring-cloud-circuitbreaker-sentinel:jar:2023.0.1.0:compile (version managed from 2023.0.1.0)
+[DEBUG]          com.alibaba.csp:sentinel-reactor-adapter:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]       com.alibaba.csp:sentinel-spring-webflux-adapter:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]       com.alibaba.csp:sentinel-spring-webmvc-6x-adapter:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]       com.alibaba.csp:sentinel-parameter-flow-control:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]          com.googlecode.concurrentlinkedhashmap:concurrentlinkedhashmap-lru:jar:1.4.2:compile
+[DEBUG]       com.alibaba.csp:sentinel-cluster-server-default:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]          com.alibaba.csp:sentinel-cluster-common-default:jar:1.8.6:compile
+[DEBUG]          io.netty:netty-handler:jar:4.1.110.Final:compile (version managed from 4.1.48.Final)
+[DEBUG]             io.netty:netty-resolver:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]             io.netty:netty-buffer:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]             io.netty:netty-transport-native-unix-common:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]             io.netty:netty-codec:jar:4.1.110.Final:compile (version managed from 4.1.110.Final)
+[DEBUG]       com.alibaba.csp:sentinel-cluster-client-default:jar:1.8.6:compile (version managed from 1.8.6)
+[DEBUG]       com.alibaba.cloud:spring-cloud-alibaba-sentinel-datasource:jar:2023.0.1.0:compile (version managed from 2023.0.1.0)
+[DEBUG]    org.springframework.cloud:spring-cloud-starter-openfeign:jar:4.1.1:compile
+[DEBUG]       org.springframework.cloud:spring-cloud-starter:jar:4.1.2:compile (version managed from 4.1.2)
+[DEBUG]          org.springframework.security:spring-security-rsa:jar:1.1.2:compile (version managed from 1.1.2) (exclusions managed from [org.springframework:spring-core:*:*, org.springframework.security:spring-security-crypto:*:*])
+[DEBUG]             org.bouncycastle:bcprov-jdk18on:jar:1.77:compile
+[DEBUG]       org.springframework.cloud:spring-cloud-openfeign-core:jar:4.1.1:compile (version managed from 4.1.1)
+[DEBUG]          org.springframework.boot:spring-boot-starter-aop:jar:3.3.0:compile (version managed from 3.2.4)
+[DEBUG]          io.github.openfeign.form:feign-form-spring:jar:3.8.0:compile (version managed from 3.8.0) (exclusions managed from [commons-io:commons-io:*:*, commons-fileupload:commons-fileupload:*:*])
+[DEBUG]             io.github.openfeign.form:feign-form:jar:3.8.0:compile
+[DEBUG]          commons-fileupload:commons-fileupload:jar:1.5:compile (version managed from 1.5)
+[DEBUG]             commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]       io.github.openfeign:feign-core:jar:13.2.1:compile (version managed from 13.2.1)
+[DEBUG]       io.github.openfeign:feign-slf4j:jar:13.2.1:compile (version managed from 13.2.1)
+[DEBUG]    org.springframework.cloud:spring-cloud-starter-loadbalancer:jar:4.1.2:compile
+[DEBUG]       org.springframework.cloud:spring-cloud-loadbalancer:jar:4.1.2:compile (version managed from 4.1.2)
+[DEBUG]          io.projectreactor.addons:reactor-extra:jar:3.5.1:compile (version managed from 3.5.1)
+[DEBUG]       org.springframework.boot:spring-boot-starter-cache:jar:3.3.0:compile (version managed from 3.2.4)
+[DEBUG]          org.springframework:spring-context-support:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]       com.stoyanr:evictor:jar:1.0.0:compile
+[DEBUG]    com.baomidou:mybatis-plus-spring-boot3-starter:jar:3.5.7:compile
+[DEBUG]       com.baomidou:mybatis-plus:jar:3.5.7:compile
+[DEBUG]          com.baomidou:mybatis-plus-core:jar:3.5.7:compile
+[DEBUG]          com.baomidou:mybatis-plus-annotation:jar:3.5.7:compile
+[DEBUG]          com.baomidou:mybatis-plus-extension:jar:3.5.7:compile
+[DEBUG]          org.mybatis:mybatis:jar:3.5.16:compile
+[DEBUG]          com.github.jsqlparser:jsqlparser:jar:4.9:compile
+[DEBUG]       org.mybatis:mybatis-spring:jar:3.0.3:compile
+[DEBUG]       com.baomidou:mybatis-plus-spring-boot-autoconfigure:jar:3.5.7:compile
+[DEBUG]       org.springframework.boot:spring-boot-autoconfigure:jar:3.3.0:compile (version managed from 3.2.6)
+[DEBUG]       org.springframework.boot:spring-boot-starter-jdbc:jar:3.3.0:compile (version managed from 3.2.6)
+[DEBUG]          com.zaxxer:HikariCP:jar:5.1.0:compile (version managed from 5.1.0)
+[DEBUG]          org.springframework:spring-jdbc:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]    com.mysql:mysql-connector-j:jar:8.2.0:runtime (exclusions managed from [com.google.protobuf:protobuf-java:*:*])
+[DEBUG]    org.springframework.boot:spring-boot-starter-data-redis:jar:3.3.0:compile
+[DEBUG]       io.lettuce:lettuce-core:jar:6.3.2.RELEASE:compile (version managed from 6.3.2.RELEASE)
+[DEBUG]          io.netty:netty-common:jar:4.1.110.Final:compile (version managed from 4.1.107.Final)
+[DEBUG]          io.netty:netty-transport:jar:4.1.110.Final:compile (version managed from 4.1.107.Final)
+[DEBUG]       org.springframework.data:spring-data-redis:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]          org.springframework.data:spring-data-keyvalue:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]             org.springframework.data:spring-data-commons:jar:3.3.0:compile (version managed from 3.3.0)
+[DEBUG]          org.springframework:spring-tx:jar:6.1.8:compile (version managed from 6.1.7)
+[DEBUG]          org.springframework:spring-oxm:jar:6.1.8:compile (version managed from 6.1.7)
+[DEBUG]          org.springframework:spring-aop:jar:6.1.8:compile (version managed from 6.1.7)
+[DEBUG]    redis.clients:jedis:jar:4.2.3:compile
+[DEBUG]       org.apache.commons:commons-pool2:jar:2.12.0:compile (version managed from 2.11.1)
+[DEBUG]       org.json:json:jar:20211205:compile
+[DEBUG]       com.google.code.gson:gson:jar:2.10.1:compile (version managed from 2.8.9)
+[DEBUG]    org.apache.skywalking:apm-toolkit-trace:jar:9.3.0:compile
+[DEBUG]    org.springdoc:springdoc-openapi-starter-webflux-ui:jar:2.6.0:compile
+[DEBUG]       org.springdoc:springdoc-openapi-starter-webflux-api:jar:2.6.0:compile
+[DEBUG]          org.springdoc:springdoc-openapi-starter-common:jar:2.6.0:compile
+[DEBUG]             io.swagger.core.v3:swagger-core-jakarta:jar:2.2.22:compile
+[DEBUG]                org.apache.commons:commons-lang3:jar:3.14.0:compile (version managed from 3.14.0)
+[DEBUG]                io.swagger.core.v3:swagger-annotations-jakarta:jar:2.2.22:compile
+[DEBUG]                io.swagger.core.v3:swagger-models-jakarta:jar:2.2.22:compile
+[DEBUG]                com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.17.1:compile (version managed from 2.16.2)
+[DEBUG]       org.webjars:swagger-ui:jar:5.17.14:compile
+[DEBUG]    org.springframework.cloud:spring-cloud-starter-bootstrap:jar:4.1.2:compile
+[DEBUG]    io.jsonwebtoken:jjwt-api:jar:0.12.6:compile
+[DEBUG]    io.jsonwebtoken:jjwt-impl:jar:0.12.6:runtime
+[DEBUG]    io.jsonwebtoken:jjwt-jackson:jar:0.12.6:runtime
+[DEBUG]       com.fasterxml.jackson.core:jackson-databind:jar:2.17.1:compile (version managed from 2.12.7.1)
+[DEBUG]          com.fasterxml.jackson.core:jackson-annotations:jar:2.17.1:compile (version managed from 2.17.1)
+[DEBUG]    org.projectlombok:lombok:jar:1.18.32:compile (optional)
+[DEBUG]    org.springframework.boot:spring-boot-starter-test:jar:3.3.0:test
+[DEBUG]       org.springframework.boot:spring-boot-test:jar:3.3.0:test (version managed from 3.3.0)
+[DEBUG]       org.springframework.boot:spring-boot-test-autoconfigure:jar:3.3.0:test (version managed from 3.3.0)
+[DEBUG]       com.jayway.jsonpath:json-path:jar:2.9.0:test (version managed from 2.9.0)
+[DEBUG]       jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.2:compile (version managed from 4.0.2)
+[DEBUG]          jakarta.activation:jakarta.activation-api:jar:2.1.3:compile (version managed from 2.1.3)
+[DEBUG]       net.minidev:json-smart:jar:2.5.1:test (version managed from 2.5.1)
+[DEBUG]          net.minidev:accessors-smart:jar:2.5.1:test
+[DEBUG]             org.ow2.asm:asm:jar:9.6:test
+[DEBUG]       org.assertj:assertj-core:jar:3.25.3:test (version managed from 3.25.3)
+[DEBUG]          net.bytebuddy:byte-buddy:jar:1.14.16:test (version managed from 1.14.11)
+[DEBUG]       org.awaitility:awaitility:jar:4.2.1:test (version managed from 4.2.1)
+[DEBUG]       org.hamcrest:hamcrest:jar:2.2:test (version managed from 2.2)
+[DEBUG]       org.junit.jupiter:junit-jupiter:jar:5.10.2:test (version managed from 5.10.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (version managed from 5.10.2)
+[DEBUG]             org.opentest4j:opentest4j:jar:1.3.0:test
+[DEBUG]             org.junit.platform:junit-platform-commons:jar:1.10.2:test (version managed from 1.10.2)
+[DEBUG]             org.apiguardian:apiguardian-api:jar:1.1.2:test
+[DEBUG]          org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (version managed from 5.10.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (version managed from 5.10.2)
+[DEBUG]             org.junit.platform:junit-platform-engine:jar:1.10.2:test (version managed from 1.10.2)
+[DEBUG]       org.mockito:mockito-core:jar:5.11.0:test (version managed from 5.11.0)
+[DEBUG]          net.bytebuddy:byte-buddy-agent:jar:1.14.16:test (version managed from 1.14.12)
+[DEBUG]          org.objenesis:objenesis:jar:3.3:test
+[DEBUG]       org.mockito:mockito-junit-jupiter:jar:5.11.0:test (version managed from 5.11.0)
+[DEBUG]       org.skyscreamer:jsonassert:jar:1.5.1:test (version managed from 1.5.1)
+[DEBUG]          com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[DEBUG]       org.springframework:spring-core:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]          org.springframework:spring-jcl:jar:6.1.8:compile (version managed from 6.1.8)
+[DEBUG]       org.springframework:spring-test:jar:6.1.8:test (version managed from 6.1.8)
+[DEBUG]       org.xmlunit:xmlunit-core:jar:2.9.1:test (version managed from 2.9.1)
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ heritage-user-service ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=65600, ConflictMarker.markTime=61700, ConflictMarker.nodeCount=2, ConflictIdSorter.graphTime=38400, ConflictIdSorter.topsortTime=6900, ConflictIdSorter.conflictIdCount=2, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=78000, ConflictResolver.conflictItemCount=2, DfDependencyCollector.collectTime=7572700, DfDependencyCollector.transformTime=262600}
+[DEBUG] org.apache.maven.plugins:maven-clean-plugin:jar:3.3.2
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:4.0.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-clean-plugin:3.3.2
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-clean-plugin:3.3.2
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-clean-plugin:3.3.2
+[DEBUG]   Included: org.apache.maven.plugins:maven-clean-plugin:jar:3.3.2
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:4.0.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-clean-plugin:3.3.2:clean from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-clean-plugin:3.3.2, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@7852e922]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-clean-plugin:3.3.2:clean:default-clean' with basic configurator -->
+[DEBUG]   (f) directory = E:\trea-code\heritage_pro\heritage-user-service\target
+[DEBUG]   (f) excludeDefaultDirectories = false
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) fast = false
+[DEBUG]   (f) fastMode = background
+[DEBUG]   (f) followSymLinks = false
+[DEBUG]   (f) outputDirectory = E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[DEBUG]   (f) reportDirectory = E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[DEBUG]   (f) retryOnError = true
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@765d55d5
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) testOutputDirectory = E:\trea-code\heritage_pro\heritage-user-service\target\test-classes
+[DEBUG] -- end configuration --
+[INFO] Deleting E:\trea-code\heritage_pro\heritage-user-service\target
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\maven-status\maven-compiler-plugin\compile\default-compile\inputFiles.lst
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\maven-status\maven-compiler-plugin\compile\default-compile\createdFiles.lst
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\maven-status\maven-compiler-plugin\compile\default-compile
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\maven-status\maven-compiler-plugin\compile
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\maven-status\maven-compiler-plugin
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\maven-status
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\UserApplication.class
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\service\UserService.class
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\service
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\feign\AccountFeignClient.class
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\feign
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\controller\UserController.class
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\controller
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\config\SwaggerConfig.class
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\config\FeignConfig.class
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf\config
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\org\aysf
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\org
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\mapper\ UserMapper.xml
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes\mapper
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\application.yml.bak
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\application.properties
+[INFO] Deleting file E:\trea-code\heritage_pro\heritage-user-service\target\classes\ bootstrap.properties
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[INFO] Deleting directory E:\trea-code\heritage_pro\heritage-user-service\target
+[DEBUG] Skipping non-existing directory E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[DEBUG] Skipping non-existing directory E:\trea-code\heritage_pro\heritage-user-service\target\test-classes
+[DEBUG] Skipping non-existing directory E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ heritage-user-service ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=54300, ConflictMarker.markTime=23900, ConflictMarker.nodeCount=13, ConflictIdSorter.graphTime=45800, ConflictIdSorter.topsortTime=13500, ConflictIdSorter.conflictIdCount=9, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=123300, ConflictResolver.conflictItemCount=13, DfDependencyCollector.collectTime=40298900, DfDependencyCollector.transformTime=280700}
+[DEBUG] org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]    org.codehaus.plexus:plexus-interpolation:jar:1.26:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.5.1:compile
+[DEBUG]    org.apache.maven.shared:maven-filtering:jar:3.3.1:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       org.sonatype.plexus:plexus-build-api:jar:0.0.7:compile
+[DEBUG]    commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.commons:commons-lang3:jar:3.12.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Included: org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.26
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.5.1
+[DEBUG]   Included: org.apache.maven.shared:maven-filtering:jar:3.3.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-build-api:jar:0.0.7
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.12.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@7852e922]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources:default-resources' with basic configurator -->
+[DEBUG]   (f) addDefaultExcludes = true
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (s) delimiters = [@]
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (f) fileNameFiltering = false
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: edu.aysf:heritage-user-service:1.0-SNAPSHOT @ E:\trea-code\heritage_pro\heritage-user-service\pom.xml
+[DEBUG]   (f) propertiesEncoding = UTF-8
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: true, FileSet {directory: E:\trea-code\heritage_pro\heritage-user-service\src\main\resources, PatternSet [includes: {**/application*.yml, **/application*.yaml, **/application*.properties}, excludes: {}]}}, Resource {targetPath: null, filtering: false, FileSet {directory: E:\trea-code\heritage_pro\heritage-user-service\src\main\resources, PatternSet [includes: {}, excludes: {**/application*.yml, **/application*.yaml, **/application*.properties}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@765d55d5
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = false
+[DEBUG] -- end configuration --
+[DEBUG] properties used:
+[DEBUG] activemq.version: 6.1.2
+[DEBUG] angus-mail.version: 2.0.3
+[DEBUG] artemis.version: 2.33.0
+[DEBUG] aspectj.version: 1.9.22
+[DEBUG] assertj.version: 3.25.3
+[DEBUG] awaitility.version: 4.2.1
+[DEBUG] brave.version: 6.0.3
+[DEBUG] build-helper-maven-plugin.version: 3.5.0
+[DEBUG] byte-buddy.version: 1.14.16
+[DEBUG] cache2k.version: 2.6.1.Final
+[DEBUG] caffeine.version: 3.1.8
+[DEBUG] cassandra-driver.version: 4.18.1
+[DEBUG] classmate.version: 1.7.0
+[DEBUG] classworlds.conf: E:\apache-maven-3.9.9-bin\bin\m2.conf
+[DEBUG] commons-codec.version: 1.16.1
+[DEBUG] commons-dbcp2.version: 2.12.0
+[DEBUG] commons-lang3.version: 3.14.0
+[DEBUG] commons-pool.version: 1.6
+[DEBUG] commons-pool2.version: 2.12.0
+[DEBUG] couchbase-client.version: 3.6.2
+[DEBUG] crac.version: 1.4.0
+[DEBUG] cyclonedx-maven-plugin.version: 2.8.0
+[DEBUG] db2-jdbc.version: 11.5.9.0
+[DEBUG] dependency-management-plugin.version: 1.1.5
+[DEBUG] derby.version: 10.16.1.1
+[DEBUG] ehcache3.version: 3.10.8
+[DEBUG] elasticsearch-client.version: 8.13.4
+[DEBUG] env.=::: ::\
+[DEBUG] env.=E:: E:\trea-code\heritage_pro
+[DEBUG] env.=EXITCODE: 00000001
+[DEBUG] env.ALLUSERSPROFILE: C:\ProgramData
+[DEBUG] env.ANDROID_HOME: E:\android-sdk_r24.4.1-windows
+[DEBUG] env.APPCODE_VM_OPTIONS: E:\华为\Documents\JetBrains激活\适用2024版本\JetBrains  2023 最新全家桶激活\方式3：永久激活补丁+脚本（适合最新版本，可显示到2025年）\jetbra\vmoptions\appcode.vmoptions
+[DEBUG] env.APPDATA: C:\Users\华为\AppData\Roaming
+[DEBUG] env.APPIUM_HOME: D:\Appium
+[DEBUG] env.AQUA_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\aqua.vmoptions
+[DEBUG] env.CHROMEDRIVER: D:\Python\chromedriver.exe
+[DEBUG] env.CLASSPATH: .;C:\Users\华为\.jdks\corretto-17.0.13\lib\dt.jar;C:\Users\华为\.jdks\corretto-17.0.13\lib\tools.jar; 
+[DEBUG] env.CLASSWORLDS_JAR: "E:\apache-maven-3.9.9-bin\boot\plexus-classworlds-2.8.0.jar"
+[DEBUG] env.CLASSWORLDS_LAUNCHER: org.codehaus.plexus.classworlds.launcher.Launcher
+[DEBUG] env.CLION_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\clion.vmoptions
+[DEBUG] env.COMMONPROGRAMFILES: C:\Program Files\Common Files
+[DEBUG] env.COMMONPROGRAMFILES(X86): C:\Program Files (x86)\Common Files
+[DEBUG] env.COMMONPROGRAMW6432: C:\Program Files\Common Files
+[DEBUG] env.COMPUTERNAME: LAPTOP-TRIRPLNF
+[DEBUG] env.COMSPEC: C:\WINDOWS\system32\cmd.exe
+[DEBUG] env.DATAGRIP_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\datagrip.vmoptions
+[DEBUG] env.DATASPELL_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\dataspell.vmoptions
+[DEBUG] env.DEVECOSTUDIO_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\devecostudio.vmoptions
+[DEBUG] env.EFC_22964: 1
+[DEBUG] env.ERROR_CODE: 0
+[DEBUG] env.EXEC_DIR: E:\trea-code\heritage_pro
+[DEBUG] env.FPS_BROWSER_APP_PROFILE_STRING: Internet Explorer
+[DEBUG] env.FPS_BROWSER_USER_PROFILE_STRING: Default
+[DEBUG] env.GATEWAY_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\gateway.vmoptions
+[DEBUG] env.GOLAND_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\goland.vmoptions
+[DEBUG] env.HOMEDRIVE: C:
+[DEBUG] env.HOMEPATH: \Users\华为
+[DEBUG] env.IDEA_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\idea.vmoptions
+[DEBUG] env.JAVACMD: C:\Users\华为\.jdks\corretto-17.0.13\bin\java.exe
+[DEBUG] env.JAVA_HOME: C:\Users\华为\.jdks\corretto-17.0.13
+[DEBUG] env.JETBRAINSCLIENT_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\jetbrainsclient.vmoptions
+[DEBUG] env.JETBRAINS_CLIENT_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\jetbrains_client.vmoptions
+[DEBUG] env.JVMCONFIG: \.mvn\jvm.config
+[DEBUG] env.LEVEL_ZERO_V1_SDK_PATH: C:\Program Files\LevelZeroSDK\1.21.10\
+[DEBUG] env.LOCALAPPDATA: C:\Users\华为\AppData\Local
+[DEBUG] env.LOGONSERVER: \\LAPTOP-TRIRPLNF
+[DEBUG] env.MAVEN_CMD_LINE_ARGS: clean compile -pl heritage-user-service -U -X
+[DEBUG] env.MAVEN_HOME: E:\apache-maven-3.9.9-bin
+[DEBUG] env.MAVEN_PROJECTBASEDIR: E:\trea-code\heritage_pro
+[DEBUG] env.MYSQL_HOME: E:\MySQL
+[DEBUG] env.NODE_PATH: C:\\Program Files\\nodejs\\node_global\\node_modules
+[DEBUG] env.NUMBER_OF_PROCESSORS: 8
+[DEBUG] env.NVM_HOME: E:\tools\nvm
+[DEBUG] env.NVM_SYMLINK: E:\tools\nodejs
+[DEBUG] env.ONEDRIVE: C:\Users\华为\OneDrive
+[DEBUG] env.OS: Windows_NT
+[DEBUG] env.PATH: C:\Program Files\Java\jdk-17\bin;E:\ZenTao\bin\sliksvn;E:\ZenTao\zbox\nssm\win64;D:\VNware\bin\;ProgramData\Oracle\Java\javapath;Program Files\Common Files\Oracle\Java\javapath;Program Files (x86)\Common Files\Oracle\Java\javapath;Windows\system32;Windows;Windows\System32\Wbem;Windows\System32\WindowsPowerShell\v1.0\;Windows\System32\OpenSSH\;WINDOWS\system32;WINDOWS;WINDOWS\System32\Wbem;WINDOWS\System32\WindowsPowerShell\v1.0\;WINDOWS\System32\OpenSSH\;Users\华为\.jdks\corretto-17.0.13\bin;C;\Users\华为\.jdks\corretto-17.0.13\jre\bin;C;\Program Files\dotnet\;D:\apython\chromedriver.exe;E:\MySQL\bin;E:\apache-maven-3.5.4\bin;Program Files\Git\cmd;Program Files\\nodejs\\node_global\\node_modules;E:\微信web开发者工具\dll;D:;Xsh;ll\;Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;Program Files (x86)\NVIDIA Corporation\PhysX\Common;nodejs\node_global;Users\;E:\apache-maven-3.9.9-bin\bin;Program Files\dotnet\;D:\Git\cmd;D:\微信web开发者工具\dll;D:\npm-global;E:\tools\nvm;E:\tools\nodejs;E:\tools\node\node-12.22.0\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;E:\tools\Redis for Windows 5.0.14.1\;D:\Xshell\;Users\华为\AppData\Local\Programs\Python\Python313\Scripts\;Users\华为\AppData\Local\Programs\Python\Python313\;Users\华为\AppData\Local\Programs\Python\Python312\Scripts\;Users\华为\AppData\Local\Programs\Python\Python312\;Users\华为\AppData\Local\Programs\Python\Python310\Scripts\;Users\华为\AppData\Local\Programs\Python\Python310\;Users\华为\AppData\Local\Microsoft\WindowsApps;Users\华为\.jdks\corretto-17.0.13\bin;D:\PyCharm Community Edition 2024.3.2\bin;D:\Python\chromedriver.exe;Program Files\nodejs\node_global;D:\Microsoft VS Code\bin;D:\PyCharm 2024.1.5\bin;Users\华为\AppData\Roaming\npm;E:\chromedriver-win64;E:\android-sdk_r24.4.1-windows\android-sdk-windows\platform-tools;E:\android-sdk_r24.4.1-windows\android-sdk-windows\tools;D:\PyCharm 2022.1.4\bin;;E:\tools\nvm;E:\tools\nodejs;C:\Users\华为\AppData\Roaming\npm
+[DEBUG] env.PATHEXT: .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+[DEBUG] env.PHPSTORM_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\phpstorm.vmoptions
+[DEBUG] env.PROCESSOR_ARCHITECTURE: AMD64
+[DEBUG] env.PROCESSOR_IDENTIFIER: Intel64 Family 6 Model 140 Stepping 2, GenuineIntel
+[DEBUG] env.PROCESSOR_LEVEL: 6
+[DEBUG] env.PROCESSOR_REVISION: 8c02
+[DEBUG] env.PROGRAMDATA: C:\ProgramData
+[DEBUG] env.PROGRAMFILES: C:\Program Files
+[DEBUG] env.PROGRAMFILES(X86): C:\Program Files (x86)
+[DEBUG] env.PROGRAMW6432: C:\Program Files
+[DEBUG] env.PROMPT: $P$G
+[DEBUG] env.PSMODULEPATH: C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+[DEBUG] env.PUBLIC: C:\Users\Public
+[DEBUG] env.PYCHARM: D:\PyCharm 2022.1.4\bin;
+[DEBUG] env.PYCHARM COMMUNITY EDITION: D:\PyCharm Community Edition 2024.3.2\bin;
+[DEBUG] env.PYCHARM_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\pycharm.vmoptions
+[DEBUG] env.RIDER_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\rider.vmoptions
+[DEBUG] env.RUBYMINE_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\rubymine.vmoptions
+[DEBUG] env.RUSTROVER_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\rustrover.vmoptions
+[DEBUG] env.SESSIONNAME: Console
+[DEBUG] env.STUDIO_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\studio.vmoptions
+[DEBUG] env.SYSTEMDRIVE: C:
+[DEBUG] env.SYSTEMROOT: C:\WINDOWS
+[DEBUG] env.TEMP: C:\Users\华为\AppData\Local\Temp
+[DEBUG] env.TMP: C:\Users\华为\AppData\Local\Temp
+[DEBUG] env.USERDOMAIN: LAPTOP-TRIRPLNF
+[DEBUG] env.USERDOMAIN_ROAMINGPROFILE: LAPTOP-TRIRPLNF
+[DEBUG] env.USERNAME: 华为
+[DEBUG] env.USERPROFILE: C:\Users\华为
+[DEBUG] env.WDIR: E:\
+[DEBUG] env.WEBIDE_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\webide.vmoptions
+[DEBUG] env.WEBSTORM_VM_OPTIONS: E:\JetBrains-2025-po-jie-bao\JetBrains-2025-po-jie-bao\jetbra\vmoptions\webstorm.vmoptions
+[DEBUG] env.WINDIR: C:\WINDOWS
+[DEBUG] env.ZENTAO_ENV: zbox-windows
+[DEBUG] env.ZES_ENABLE_SYSMAN: 1
+[DEBUG] env.ZT_CACHE_DRIVER: redis
+[DEBUG] env.ZT_CACHE_ENABLE: true
+[DEBUG] env.ZT_CACHE_LIFETIME: 300
+[DEBUG] env.ZT_CACHE_NAMESPACE: zentao
+[DEBUG] env.ZT_CACHE_SCOPE: private
+[DEBUG] env.ZT_REDIS_HOST: 127.0.0.1
+[DEBUG] env.ZT_REDIS_PASSWORD: pass4Redis
+[DEBUG] env.ZT_REDIS_PORT: 6379
+[DEBUG] env.ZT_REDIS_SERIALIZER: igbinary
+[DEBUG] env.ZT_REDIS_USERNAME: root
+[DEBUG] file.encoding: GBK
+[DEBUG] file.separator: \
+[DEBUG] flyway.version: 10.10.0
+[DEBUG] freemarker.version: 2.3.32
+[DEBUG] git-commit-id-maven-plugin.version: 8.0.2
+[DEBUG] glassfish-jaxb.version: 4.0.5
+[DEBUG] glassfish-jstl.version: 3.0.1
+[DEBUG] graphql-java.version: 22.0
+[DEBUG] groovy.version: 4.0.21
+[DEBUG] gson.version: 2.10.1
+[DEBUG] h2.version: 2.2.224
+[DEBUG] hamcrest.version: 2.2
+[DEBUG] hazelcast.version: 5.4.0
+[DEBUG] hibernate-validator.version: 8.0.1.Final
+[DEBUG] hibernate.version: 6.5.2.Final
+[DEBUG] hikaricp.version: 5.1.0
+[DEBUG] hsqldb.version: 2.7.2
+[DEBUG] htmlunit.version: 2.70.0
+[DEBUG] httpasyncclient.version: 4.1.5
+[DEBUG] httpclient5.version: 5.3.1
+[DEBUG] httpcore.version: 4.4.16
+[DEBUG] httpcore5.version: 5.2.4
+[DEBUG] infinispan.version: 15.0.4.Final
+[DEBUG] influxdb-java.version: 2.24
+[DEBUG] jackson-bom.version: 2.17.1
+[DEBUG] jakarta-activation.version: 2.1.3
+[DEBUG] jakarta-annotation.version: 2.1.1
+[DEBUG] jakarta-inject.version: 2.0.1
+[DEBUG] jakarta-jms.version: 3.1.0
+[DEBUG] jakarta-json-bind.version: 3.0.1
+[DEBUG] jakarta-json.version: 2.1.3
+[DEBUG] jakarta-mail.version: 2.1.3
+[DEBUG] jakarta-management.version: 1.1.4
+[DEBUG] jakarta-persistence.version: 3.1.0
+[DEBUG] jakarta-servlet-jsp-jstl.version: 3.0.0
+[DEBUG] jakarta-servlet.version: 6.0.0
+[DEBUG] jakarta-transaction.version: 2.0.1
+[DEBUG] jakarta-validation.version: 3.0.2
+[DEBUG] jakarta-websocket.version: 2.1.1
+[DEBUG] jakarta-ws-rs.version: 3.1.0
+[DEBUG] jakarta-xml-bind.version: 4.0.2
+[DEBUG] jakarta-xml-soap.version: 3.0.2
+[DEBUG] jakarta-xml-ws.version: 4.0.2
+[DEBUG] janino.version: 3.1.12
+[DEBUG] java.class.path: E:\apache-maven-3.9.9-bin\boot\plexus-classworlds-2.8.0.jar
+[DEBUG] java.class.version: 61.0
+[DEBUG] java.home: C:\Users\华为\.jdks\corretto-17.0.13
+[DEBUG] java.io.tmpdir: C:\Users\华为\AppData\Local\Temp\
+[DEBUG] java.library.path: C:\Users\华为\.jdks\corretto-17.0.13\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-17\bin;E:\ZenTao\bin\sliksvn;E:\ZenTao\zbox\nssm\win64;D:\VNware\bin\;ProgramData\Oracle\Java\javapath;Program Files\Common Files\Oracle\Java\javapath;Program Files (x86)\Common Files\Oracle\Java\javapath;Windows\system32;Windows;Windows\System32\Wbem;Windows\System32\WindowsPowerShell\v1.0\;Windows\System32\OpenSSH\;WINDOWS\system32;WINDOWS;WINDOWS\System32\Wbem;WINDOWS\System32\WindowsPowerShell\v1.0\;WINDOWS\System32\OpenSSH\;Users\华为\.jdks\corretto-17.0.13\bin;C;\Users\华为\.jdks\corretto-17.0.13\jre\bin;C;\Program Files\dotnet\;D:\apython\chromedriver.exe;E:\MySQL\bin;E:\apache-maven-3.5.4\bin;Program Files\Git\cmd;Program Files\\nodejs\\node_global\\node_modules;E:\微信web开发者工具\dll;D:;Xsh;ll\;Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;Program Files (x86)\NVIDIA Corporation\PhysX\Common;nodejs\node_global;Users\;E:\apache-maven-3.9.9-bin\bin;Program Files\dotnet\;D:\Git\cmd;D:\微信web开发者工具\dll;D:\npm-global;E:\tools\nvm;E:\tools\nodejs;E:\tools\node\node-12.22.0\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;E:\tools\Redis for Windows 5.0.14.1\;D:\Xshell\;Users\华为\AppData\Local\Programs\Python\Python313\Scripts\;Users\华为\AppData\Local\Programs\Python\Python313\;Users\华为\AppData\Local\Programs\Python\Python312\Scripts\;Users\华为\AppData\Local\Programs\Python\Python312\;Users\华为\AppData\Local\Programs\Python\Python310\Scripts\;Users\华为\AppData\Local\Programs\Python\Python310\;Users\华为\AppData\Local\Microsoft\WindowsApps;Users\华为\.jdks\corretto-17.0.13\bin;D:\PyCharm Community Edition 2024.3.2\bin;D:\Python\chromedriver.exe;Program Files\nodejs\node_global;D:\Microsoft VS Code\bin;D:\PyCharm 2024.1.5\bin;Users\华为\AppData\Roaming\npm;E:\chromedriver-win64;E:\android-sdk_r24.4.1-windows\android-sdk-windows\platform-tools;E:\android-sdk_r24.4.1-windows\android-sdk-windows\tools;D:\PyCharm 2022.1.4\bin;;E:\tools\nvm;E:\tools\nodejs;C:\Users\华为\AppData\Roaming\npm;.
+[DEBUG] java.runtime.name: OpenJDK Runtime Environment
+[DEBUG] java.runtime.version: 17.0.13+11-LTS
+[DEBUG] java.specification.maintenance.version: 1
+[DEBUG] java.specification.name: Java Platform API Specification
+[DEBUG] java.specification.vendor: Oracle Corporation
+[DEBUG] java.specification.version: 17
+[DEBUG] java.vendor: Amazon.com Inc.
+[DEBUG] java.vendor.url: https://aws.amazon.com/corretto/
+[DEBUG] java.vendor.url.bug: https://github.com/corretto/corretto-17/issues/
+[DEBUG] java.vendor.version: Corretto-17.0.13.11.1
+[DEBUG] java.version: 17.0.13
+[DEBUG] java.version.date: 2024-10-15
+[DEBUG] java.vm.compressedOopsMode: Zero based
+[DEBUG] java.vm.info: mixed mode, sharing
+[DEBUG] java.vm.name: OpenJDK 64-Bit Server VM
+[DEBUG] java.vm.specification.name: Java Virtual Machine Specification
+[DEBUG] java.vm.specification.vendor: Oracle Corporation
+[DEBUG] java.vm.specification.version: 17
+[DEBUG] java.vm.vendor: Amazon.com Inc.
+[DEBUG] java.vm.version: 17.0.13+11-LTS
+[DEBUG] javax-cache.version: 1.1.1
+[DEBUG] javax-money.version: 1.1
+[DEBUG] jaxen.version: 2.0.0
+[DEBUG] jaybird.version: 5.0.4.java11
+[DEBUG] jboss-logging.version: 3.5.3.Final
+[DEBUG] jdk.debug: release
+[DEBUG] jdom2.version: 2.0.6.1
+[DEBUG] jedis.version: 4.2.3
+[DEBUG] jersey.version: 3.1.6
+[DEBUG] jetty-reactive-httpclient.version: 4.0.4
+[DEBUG] jetty.version: 12.0.9
+[DEBUG] jmustache.version: 1.16
+[DEBUG] jooq.version: 3.19.8
+[DEBUG] json-path.version: 2.9.0
+[DEBUG] json-smart.version: 2.5.1
+[DEBUG] jsonassert.version: 1.5.1
+[DEBUG] jtds.version: 1.3.1
+[DEBUG] junit-jupiter.version: 5.10.2
+[DEBUG] junit.version: 4.13.2
+[DEBUG] kafka.version: 3.7.0
+[DEBUG] kotlin-coroutines.version: 1.8.1
+[DEBUG] kotlin-serialization.version: 1.6.3
+[DEBUG] kotlin.version: 1.9.24
+[DEBUG] lettuce.version: 6.3.2.RELEASE
+[DEBUG] library.jansi.path: E:\apache-maven-3.9.9-bin\lib\jansi-native
+[DEBUG] line.separator: 
+
+[DEBUG] liquibase.version: 4.27.0
+[DEBUG] log4j2.version: 2.23.1
+[DEBUG] logback.version: 1.5.6
+[DEBUG] lombok.version: 1.18.32
+[DEBUG] mariadb.version: 3.3.3
+[DEBUG] maven-antrun-plugin.version: 3.1.0
+[DEBUG] maven-assembly-plugin.version: 3.7.1
+[DEBUG] maven-clean-plugin.version: 3.3.2
+[DEBUG] maven-compiler-plugin.version: 3.13.0
+[DEBUG] maven-dependency-plugin.version: 3.6.1
+[DEBUG] maven-deploy-plugin.version: 3.1.2
+[DEBUG] maven-enforcer-plugin.version: 3.4.1
+[DEBUG] maven-failsafe-plugin.version: 3.2.5
+[DEBUG] maven-help-plugin.version: 3.4.0
+[DEBUG] maven-install-plugin.version: 3.1.2
+[DEBUG] maven-invoker-plugin.version: 3.6.1
+[DEBUG] maven-jar-plugin.version: 3.4.1
+[DEBUG] maven-javadoc-plugin.version: 3.6.3
+[DEBUG] maven-resources-plugin.version: 3.3.1
+[DEBUG] maven-shade-plugin.version: 3.5.3
+[DEBUG] maven-source-plugin.version: 3.3.1
+[DEBUG] maven-surefire-plugin.version: 3.2.5
+[DEBUG] maven-war-plugin.version: 3.4.0
+[DEBUG] maven.build.timestamp: 2026-01-17T09:08:23Z
+[DEBUG] maven.build.version: Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+[DEBUG] maven.compiler.release: 17
+[DEBUG] maven.compiler.source: 17
+[DEBUG] maven.compiler.target: 17
+[DEBUG] maven.conf: E:\apache-maven-3.9.9-bin/conf
+[DEBUG] maven.home: E:\apache-maven-3.9.9-bin
+[DEBUG] maven.multiModuleProjectDirectory: E:\trea-code\heritage_pro
+[DEBUG] maven.version: 3.9.9
+[DEBUG] micrometer-tracing.version: 1.3.0
+[DEBUG] micrometer.version: 1.13.0
+[DEBUG] mockito.version: 5.11.0
+[DEBUG] mongodb.version: 5.0.1
+[DEBUG] mssql-jdbc.version: 12.6.1.jre11
+[DEBUG] mybatis-plus.version: 3.5.7
+[DEBUG] mysql.version: 8.2.0
+[DEBUG] native-build-tools-plugin.version: 0.10.2
+[DEBUG] native.encoding: GBK
+[DEBUG] nekohtml.version: 1.9.22
+[DEBUG] neo4j-java-driver.version: 5.20.0
+[DEBUG] netty.version: 4.1.110.Final
+[DEBUG] okhttp.version: 4.12.0
+[DEBUG] opentelemetry.version: 1.37.0
+[DEBUG] oracle-database.version: 21.9.0.0
+[DEBUG] oracle-r2dbc.version: 1.2.0
+[DEBUG] os.arch: amd64
+[DEBUG] os.name: Windows 11
+[DEBUG] os.version: 10.0
+[DEBUG] path.separator: ;
+[DEBUG] pooled-jms.version: 3.1.6
+[DEBUG] postgresql.version: 42.7.3
+[DEBUG] project.baseUri: file:/E:/trea-code/heritage_pro/heritage-user-service/
+[DEBUG] project.build.sourceEncoding: UTF-8
+[DEBUG] project.reporting.outputEncoding: UTF-8
+[DEBUG] prometheus-client.version: 1.2.1
+[DEBUG] prometheus-simpleclient.version: 0.16.0
+[DEBUG] pulsar-reactive.version: 0.5.5
+[DEBUG] pulsar.version: 3.2.3
+[DEBUG] quartz.version: 2.3.2
+[DEBUG] querydsl.version: 5.1.0
+[DEBUG] r2dbc-h2.version: 1.0.0.RELEASE
+[DEBUG] r2dbc-mariadb.version: 1.2.0
+[DEBUG] r2dbc-mssql.version: 1.0.2.RELEASE
+[DEBUG] r2dbc-mysql.version: 1.1.3
+[DEBUG] r2dbc-pool.version: 1.0.1.RELEASE
+[DEBUG] r2dbc-postgresql.version: 1.0.5.RELEASE
+[DEBUG] r2dbc-proxy.version: 1.1.5.RELEASE
+[DEBUG] r2dbc-spi.version: 1.0.0.RELEASE
+[DEBUG] rabbit-amqp-client.version: 5.21.0
+[DEBUG] rabbit-stream-client.version: 0.15.0
+[DEBUG] reactive-streams.version: 1.0.4
+[DEBUG] reactor-bom.version: 2023.0.6
+[DEBUG] resource.delimiter: @
+[DEBUG] rest-assured.version: 5.4.0
+[DEBUG] rsocket.version: 1.1.3
+[DEBUG] rxjava3.version: 3.1.8
+[DEBUG] saaj-impl.version: 3.0.4
+[DEBUG] selenium-htmlunit.version: 4.13.0
+[DEBUG] selenium.version: 4.19.1
+[DEBUG] sendgrid.version: 4.10.2
+[DEBUG] skywalking.version: 9.3.0
+[DEBUG] slf4j.version: 2.0.13
+[DEBUG] snakeyaml.version: 2.2
+[DEBUG] spring-amqp.version: 3.1.5
+[DEBUG] spring-authorization-server.version: 1.3.0
+[DEBUG] spring-batch.version: 5.1.2
+[DEBUG] spring-boot.run.main-class: ${start-class}
+[DEBUG] spring-boot.version: 3.3.0
+[DEBUG] spring-cloud-alibaba.version: 2023.0.1.0
+[DEBUG] spring-cloud.version: 2023.0.1
+[DEBUG] spring-data-bom.version: 2024.0.0
+[DEBUG] spring-framework.version: 6.1.8
+[DEBUG] spring-graphql.version: 1.3.0
+[DEBUG] spring-hateoas.version: 2.3.0
+[DEBUG] spring-integration.version: 6.3.0
+[DEBUG] spring-kafka.version: 3.2.0
+[DEBUG] spring-ldap.version: 3.2.3
+[DEBUG] spring-pulsar.version: 1.1.0
+[DEBUG] spring-restdocs.version: 3.0.1
+[DEBUG] spring-retry.version: 2.0.6
+[DEBUG] spring-security.version: 6.3.0
+[DEBUG] spring-session.version: 3.3.0
+[DEBUG] spring-ws.version: 4.0.11
+[DEBUG] springdoc.version: 2.6.0
+[DEBUG] sqlite-jdbc.version: 3.45.3.0
+[DEBUG] sun.arch.data.model: 64
+[DEBUG] sun.boot.library.path: C:\Users\华为\.jdks\corretto-17.0.13\bin
+[DEBUG] sun.cpu.endian: little
+[DEBUG] sun.cpu.isalist: amd64
+[DEBUG] sun.io.unicode.encoding: UnicodeLittle
+[DEBUG] sun.java.command: org.codehaus.plexus.classworlds.launcher.Launcher clean compile -pl heritage-user-service -U -X
+[DEBUG] sun.java.launcher: SUN_STANDARD
+[DEBUG] sun.jnu.encoding: GBK
+[DEBUG] sun.management.compiler: HotSpot 64-Bit Tiered Compilers
+[DEBUG] sun.os.patch.level: 
+[DEBUG] testcontainers.version: 1.19.8
+[DEBUG] thymeleaf-extras-data-attribute.version: 2.0.1
+[DEBUG] thymeleaf-extras-springsecurity.version: 3.1.2.RELEASE
+[DEBUG] thymeleaf-layout-dialect.version: 3.3.0
+[DEBUG] thymeleaf.version: 3.1.2.RELEASE
+[DEBUG] tomcat.version: 10.1.24
+[DEBUG] unboundid-ldapsdk.version: 6.0.11
+[DEBUG] undertow.version: 2.3.13.Final
+[DEBUG] user.country: CN
+[DEBUG] user.dir: E:\trea-code\heritage_pro
+[DEBUG] user.home: C:\Users\华为
+[DEBUG] user.language: zh
+[DEBUG] user.name: 华为
+[DEBUG] user.script: 
+[DEBUG] user.variant: 
+[DEBUG] versions-maven-plugin.version: 2.16.2
+[DEBUG] webjars-locator-core.version: 0.58
+[DEBUG] wsdl4j.version: 1.6.3
+[DEBUG] xml-maven-plugin.version: 1.1.0
+[DEBUG] xmlunit2.version: 2.9.1
+[DEBUG] yasson.version: 3.0.3
+[DEBUG] zipkin-reporter.version: 3.4.0
+[DEBUG] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] Using 'UTF-8' encoding to copy filtered properties files.
+[DEBUG] resource with targetPath null
+directory E:\trea-code\heritage_pro\heritage-user-service\src\main\resources
+excludes []
+includes [**/application*.yml, **/application*.yaml, **/application*.properties]
+[DEBUG] ignoreDelta true
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[DEBUG] Copying file application.properties
+[DEBUG] file application.properties has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource 'application.properties'.
+[DEBUG] filtering E:\trea-code\heritage_pro\heritage-user-service\src\main\resources\application.properties to E:\trea-code\heritage_pro\heritage-user-service\target\classes\application.properties
+[DEBUG] resource with targetPath null
+directory E:\trea-code\heritage_pro\heritage-user-service\src\main\resources
+excludes [**/application*.yml, **/application*.yaml, **/application*.properties]
+includes []
+[DEBUG] ignoreDelta true
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[DEBUG] Copying file  bootstrap.properties
+[DEBUG] file  bootstrap.properties has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource ' bootstrap.properties'.
+[DEBUG] copy E:\trea-code\heritage_pro\heritage-user-service\src\main\resources\ bootstrap.properties to E:\trea-code\heritage_pro\heritage-user-service\target\classes\ bootstrap.properties
+[DEBUG] Copying file application.yml.bak
+[DEBUG] file application.yml.bak has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource 'application.yml.bak'.
+[DEBUG] copy E:\trea-code\heritage_pro\heritage-user-service\src\main\resources\application.yml.bak to E:\trea-code\heritage_pro\heritage-user-service\target\classes\application.yml.bak
+[DEBUG] Copying file mapper\ UserMapper.xml
+[DEBUG] file  UserMapper.xml has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource ' UserMapper.xml'.
+[DEBUG] copy E:\trea-code\heritage_pro\heritage-user-service\src\main\resources\mapper\ UserMapper.xml to E:\trea-code\heritage_pro\heritage-user-service\target\classes\mapper\ UserMapper.xml
+[DEBUG] no user filter components
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ heritage-user-service ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=36600, ConflictMarker.markTime=17600, ConflictMarker.nodeCount=22, ConflictIdSorter.graphTime=17000, ConflictIdSorter.topsortTime=11500, ConflictIdSorter.conflictIdCount=14, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=130000, ConflictResolver.conflictItemCount=22, DfDependencyCollector.collectTime=37227700, DfDependencyCollector.transformTime=227000}
+[DEBUG] org.apache.maven.plugins:maven-compiler-plugin:jar:3.13.0
+[DEBUG]    org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-incremental:jar:1.1:compile
+[DEBUG]    org.codehaus.plexus:plexus-java:jar:1.2.0:compile
+[DEBUG]       org.ow2.asm:asm:jar:9.6:compile
+[DEBUG]       com.thoughtworks.qdox:qdox:jar:2.0.3:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-api:jar:2.15.0:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-manager:jar:2.15.0:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.codehaus.plexus:plexus-xml:jar:3.0.0:compile (version managed from default)
+[DEBUG]    org.codehaus.plexus:plexus-compiler-javac:jar:2.15.0:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:4.0.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[DEBUG]   Included: org.apache.maven.plugins:maven-compiler-plugin:jar:3.13.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.4.2
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-incremental:jar:1.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-java:jar:1.2.0
+[DEBUG]   Included: org.ow2.asm:asm:jar:9.6
+[DEBUG]   Included: com.thoughtworks.qdox:qdox:jar:2.0.3
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-api:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-manager:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-xml:jar:3.0.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-javac:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:4.0.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@7852e922]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile:default-compile' with basic configurator -->
+[DEBUG]   (f) annotationProcessorPathsUseDepMgmt = false
+[DEBUG]   (f) basedir = E:\trea-code\heritage_pro\heritage-user-service
+[DEBUG]   (f) buildDirectory = E:\trea-code\heritage_pro\heritage-user-service\target
+[DEBUG]   (f) compilePath = [E:\trea-code\heritage_pro\heritage-user-service\target\classes, E:\mvn_resp\org\springframework\boot\spring-boot-starter-webflux\3.3.0\spring-boot-starter-webflux-3.3.0.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter\3.3.0\spring-boot-starter-3.3.0.jar, E:\mvn_resp\org\springframework\boot\spring-boot\3.3.0\spring-boot-3.3.0.jar, E:\mvn_resp\org\springframework\spring-context\6.1.8\spring-context-6.1.8.jar, E:\mvn_resp\org\springframework\spring-expression\6.1.8\spring-expression-6.1.8.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-logging\3.3.0\spring-boot-starter-logging-3.3.0.jar, E:\mvn_resp\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar, E:\mvn_resp\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar, E:\mvn_resp\org\apache\logging\log4j\log4j-to-slf4j\2.23.1\log4j-to-slf4j-2.23.1.jar, E:\mvn_resp\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar, E:\mvn_resp\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar, E:\mvn_resp\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-json\3.3.0\spring-boot-starter-json-3.3.0.jar, E:\mvn_resp\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.1\jackson-datatype-jdk8-2.17.1.jar, E:\mvn_resp\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.1\jackson-datatype-jsr310-2.17.1.jar, E:\mvn_resp\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.1\jackson-module-parameter-names-2.17.1.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-reactor-netty\3.3.0\spring-boot-starter-reactor-netty-3.3.0.jar, E:\mvn_resp\io\projectreactor\netty\reactor-netty-http\1.1.19\reactor-netty-http-1.1.19.jar, E:\mvn_resp\io\netty\netty-codec-http\4.1.110.Final\netty-codec-http-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-codec-http2\4.1.110.Final\netty-codec-http2-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-resolver-dns\4.1.110.Final\netty-resolver-dns-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-codec-dns\4.1.110.Final\netty-codec-dns-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-x86_64.jar, E:\mvn_resp\io\netty\netty-resolver-dns-classes-macos\4.1.110.Final\netty-resolver-dns-classes-macos-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-x86_64.jar, E:\mvn_resp\io\netty\netty-transport-classes-epoll\4.1.110.Final\netty-transport-classes-epoll-4.1.110.Final.jar, E:\mvn_resp\io\projectreactor\netty\reactor-netty-core\1.1.19\reactor-netty-core-1.1.19.jar, E:\mvn_resp\io\netty\netty-handler-proxy\4.1.110.Final\netty-handler-proxy-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-codec-socks\4.1.110.Final\netty-codec-socks-4.1.110.Final.jar, E:\mvn_resp\org\springframework\spring-web\6.1.8\spring-web-6.1.8.jar, E:\mvn_resp\org\springframework\spring-beans\6.1.8\spring-beans-6.1.8.jar, E:\mvn_resp\io\micrometer\micrometer-observation\1.13.0\micrometer-observation-1.13.0.jar, E:\mvn_resp\io\micrometer\micrometer-commons\1.13.0\micrometer-commons-1.13.0.jar, E:\mvn_resp\org\springframework\spring-webflux\6.1.8\spring-webflux-6.1.8.jar, E:\mvn_resp\io\projectreactor\reactor-core\3.6.6\reactor-core-3.6.6.jar, E:\mvn_resp\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar, E:\mvn_resp\edu\aysf\heritage-common\1.0-SNAPSHOT\heritage-common-1.0-SNAPSHOT.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-validation\3.3.0\spring-boot-starter-validation-3.3.0.jar, E:\mvn_resp\org\apache\tomcat\embed\tomcat-embed-el\10.1.24\tomcat-embed-el-10.1.24.jar, E:\mvn_resp\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar, E:\mvn_resp\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar, E:\mvn_resp\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar, E:\mvn_resp\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar, E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-discovery\2023.0.1.0\spring-cloud-starter-alibaba-nacos-discovery-2023.0.1.0.jar, E:\mvn_resp\com\alibaba\cloud\spring-cloud-alibaba-commons\2023.0.1.0\spring-cloud-alibaba-commons-2023.0.1.0.jar, E:\mvn_resp\com\alibaba\nacos\nacos-client\2.3.2\nacos-client-2.3.2.jar, E:\mvn_resp\com\alibaba\nacos\nacos-auth-plugin\2.3.2\nacos-auth-plugin-2.3.2.jar, E:\mvn_resp\com\alibaba\nacos\nacos-encryption-plugin\2.3.2\nacos-encryption-plugin-2.3.2.jar, E:\mvn_resp\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar, E:\mvn_resp\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar, E:\mvn_resp\org\apache\httpcomponents\httpasyncclient\4.1.5\httpasyncclient-4.1.5.jar, E:\mvn_resp\org\apache\httpcomponents\httpcore-nio\4.4.16\httpcore-nio-4.4.16.jar, E:\mvn_resp\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar, E:\mvn_resp\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar, E:\mvn_resp\io\prometheus\simpleclient\0.16.0\simpleclient-0.16.0.jar, E:\mvn_resp\io\prometheus\simpleclient_tracer_otel\0.16.0\simpleclient_tracer_otel-0.16.0.jar, E:\mvn_resp\io\prometheus\simpleclient_tracer_common\0.16.0\simpleclient_tracer_common-0.16.0.jar, E:\mvn_resp\io\prometheus\simpleclient_tracer_otel_agent\0.16.0\simpleclient_tracer_otel_agent-0.16.0.jar, E:\mvn_resp\io\micrometer\micrometer-core\1.13.0\micrometer-core-1.13.0.jar, E:\mvn_resp\com\alibaba\spring\spring-context-support\1.0.11\spring-context-support-1.0.11.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-commons\4.1.2\spring-cloud-commons-4.1.2.jar, E:\mvn_resp\org\springframework\security\spring-security-crypto\6.3.0\spring-security-crypto-6.3.0.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-context\4.1.2\spring-cloud-context-4.1.2.jar, E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-config\2023.0.1.0\spring-cloud-starter-alibaba-nacos-config-2023.0.1.0.jar, E:\mvn_resp\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar, E:\mvn_resp\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar, E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-sentinel\2023.0.1.0\spring-cloud-starter-alibaba-sentinel-2023.0.1.0.jar, E:\mvn_resp\com\alibaba\csp\sentinel-transport-simple-http\1.8.6\sentinel-transport-simple-http-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-transport-common\1.8.6\sentinel-transport-common-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-datasource-extension\1.8.6\sentinel-datasource-extension-1.8.6.jar, E:\mvn_resp\com\alibaba\fastjson\1.2.83_noneautotype\fastjson-1.2.83_noneautotype.jar, E:\mvn_resp\com\alibaba\csp\sentinel-annotation-aspectj\1.8.6\sentinel-annotation-aspectj-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-core\1.8.6\sentinel-core-1.8.6.jar, E:\mvn_resp\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar, E:\mvn_resp\com\alibaba\cloud\spring-cloud-circuitbreaker-sentinel\2023.0.1.0\spring-cloud-circuitbreaker-sentinel-2023.0.1.0.jar, E:\mvn_resp\com\alibaba\csp\sentinel-reactor-adapter\1.8.6\sentinel-reactor-adapter-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-spring-webflux-adapter\1.8.6\sentinel-spring-webflux-adapter-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-spring-webmvc-6x-adapter\1.8.6\sentinel-spring-webmvc-6x-adapter-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-parameter-flow-control\1.8.6\sentinel-parameter-flow-control-1.8.6.jar, E:\mvn_resp\com\googlecode\concurrentlinkedhashmap\concurrentlinkedhashmap-lru\1.4.2\concurrentlinkedhashmap-lru-1.4.2.jar, E:\mvn_resp\com\alibaba\csp\sentinel-cluster-server-default\1.8.6\sentinel-cluster-server-default-1.8.6.jar, E:\mvn_resp\com\alibaba\csp\sentinel-cluster-common-default\1.8.6\sentinel-cluster-common-default-1.8.6.jar, E:\mvn_resp\io\netty\netty-handler\4.1.110.Final\netty-handler-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-resolver\4.1.110.Final\netty-resolver-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-buffer\4.1.110.Final\netty-buffer-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-codec\4.1.110.Final\netty-codec-4.1.110.Final.jar, E:\mvn_resp\com\alibaba\csp\sentinel-cluster-client-default\1.8.6\sentinel-cluster-client-default-1.8.6.jar, E:\mvn_resp\com\alibaba\cloud\spring-cloud-alibaba-sentinel-datasource\2023.0.1.0\spring-cloud-alibaba-sentinel-datasource-2023.0.1.0.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-openfeign\4.1.1\spring-cloud-starter-openfeign-4.1.1.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-starter\4.1.2\spring-cloud-starter-4.1.2.jar, E:\mvn_resp\org\springframework\security\spring-security-rsa\1.1.2\spring-security-rsa-1.1.2.jar, E:\mvn_resp\org\bouncycastle\bcprov-jdk18on\1.77\bcprov-jdk18on-1.77.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-openfeign-core\4.1.1\spring-cloud-openfeign-core-4.1.1.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-aop\3.3.0\spring-boot-starter-aop-3.3.0.jar, E:\mvn_resp\io\github\openfeign\form\feign-form-spring\3.8.0\feign-form-spring-3.8.0.jar, E:\mvn_resp\io\github\openfeign\form\feign-form\3.8.0\feign-form-3.8.0.jar, E:\mvn_resp\commons-fileupload\commons-fileupload\1.5\commons-fileupload-1.5.jar, E:\mvn_resp\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar, E:\mvn_resp\io\github\openfeign\feign-core\13.2.1\feign-core-13.2.1.jar, E:\mvn_resp\io\github\openfeign\feign-slf4j\13.2.1\feign-slf4j-13.2.1.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-loadbalancer\4.1.2\spring-cloud-starter-loadbalancer-4.1.2.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-loadbalancer\4.1.2\spring-cloud-loadbalancer-4.1.2.jar, E:\mvn_resp\io\projectreactor\addons\reactor-extra\3.5.1\reactor-extra-3.5.1.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-cache\3.3.0\spring-boot-starter-cache-3.3.0.jar, E:\mvn_resp\org\springframework\spring-context-support\6.1.8\spring-context-support-6.1.8.jar, E:\mvn_resp\com\stoyanr\evictor\1.0.0\evictor-1.0.0.jar, E:\mvn_resp\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.7\mybatis-plus-spring-boot3-starter-3.5.7.jar, E:\mvn_resp\com\baomidou\mybatis-plus\3.5.7\mybatis-plus-3.5.7.jar, E:\mvn_resp\com\baomidou\mybatis-plus-core\3.5.7\mybatis-plus-core-3.5.7.jar, E:\mvn_resp\com\baomidou\mybatis-plus-annotation\3.5.7\mybatis-plus-annotation-3.5.7.jar, E:\mvn_resp\com\baomidou\mybatis-plus-extension\3.5.7\mybatis-plus-extension-3.5.7.jar, E:\mvn_resp\org\mybatis\mybatis\3.5.16\mybatis-3.5.16.jar, E:\mvn_resp\com\github\jsqlparser\jsqlparser\4.9\jsqlparser-4.9.jar, E:\mvn_resp\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar, E:\mvn_resp\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.7\mybatis-plus-spring-boot-autoconfigure-3.5.7.jar, E:\mvn_resp\org\springframework\boot\spring-boot-autoconfigure\3.3.0\spring-boot-autoconfigure-3.3.0.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-jdbc\3.3.0\spring-boot-starter-jdbc-3.3.0.jar, E:\mvn_resp\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar, E:\mvn_resp\org\springframework\spring-jdbc\6.1.8\spring-jdbc-6.1.8.jar, E:\mvn_resp\org\springframework\boot\spring-boot-starter-data-redis\3.3.0\spring-boot-starter-data-redis-3.3.0.jar, E:\mvn_resp\io\lettuce\lettuce-core\6.3.2.RELEASE\lettuce-core-6.3.2.RELEASE.jar, E:\mvn_resp\io\netty\netty-common\4.1.110.Final\netty-common-4.1.110.Final.jar, E:\mvn_resp\io\netty\netty-transport\4.1.110.Final\netty-transport-4.1.110.Final.jar, E:\mvn_resp\org\springframework\data\spring-data-redis\3.3.0\spring-data-redis-3.3.0.jar, E:\mvn_resp\org\springframework\data\spring-data-keyvalue\3.3.0\spring-data-keyvalue-3.3.0.jar, E:\mvn_resp\org\springframework\data\spring-data-commons\3.3.0\spring-data-commons-3.3.0.jar, E:\mvn_resp\org\springframework\spring-tx\6.1.8\spring-tx-6.1.8.jar, E:\mvn_resp\org\springframework\spring-oxm\6.1.8\spring-oxm-6.1.8.jar, E:\mvn_resp\org\springframework\spring-aop\6.1.8\spring-aop-6.1.8.jar, E:\mvn_resp\redis\clients\jedis\4.2.3\jedis-4.2.3.jar, E:\mvn_resp\org\apache\commons\commons-pool2\2.12.0\commons-pool2-2.12.0.jar, E:\mvn_resp\org\json\json\20211205\json-20211205.jar, E:\mvn_resp\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar, E:\mvn_resp\org\apache\skywalking\apm-toolkit-trace\9.3.0\apm-toolkit-trace-9.3.0.jar, E:\mvn_resp\org\springdoc\springdoc-openapi-starter-webflux-ui\2.6.0\springdoc-openapi-starter-webflux-ui-2.6.0.jar, E:\mvn_resp\org\springdoc\springdoc-openapi-starter-webflux-api\2.6.0\springdoc-openapi-starter-webflux-api-2.6.0.jar, E:\mvn_resp\org\springdoc\springdoc-openapi-starter-common\2.6.0\springdoc-openapi-starter-common-2.6.0.jar, E:\mvn_resp\io\swagger\core\v3\swagger-core-jakarta\2.2.22\swagger-core-jakarta-2.2.22.jar, E:\mvn_resp\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar, E:\mvn_resp\io\swagger\core\v3\swagger-annotations-jakarta\2.2.22\swagger-annotations-jakarta-2.2.22.jar, E:\mvn_resp\io\swagger\core\v3\swagger-models-jakarta\2.2.22\swagger-models-jakarta-2.2.22.jar, E:\mvn_resp\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.17.1\jackson-dataformat-yaml-2.17.1.jar, E:\mvn_resp\org\webjars\swagger-ui\5.17.14\swagger-ui-5.17.14.jar, E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-bootstrap\4.1.2\spring-cloud-starter-bootstrap-4.1.2.jar, E:\mvn_resp\io\jsonwebtoken\jjwt-api\0.12.6\jjwt-api-0.12.6.jar, E:\mvn_resp\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar, E:\mvn_resp\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar, E:\mvn_resp\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar, E:\mvn_resp\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar, E:\mvn_resp\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar, E:\mvn_resp\org\springframework\spring-core\6.1.8\spring-core-6.1.8.jar, E:\mvn_resp\org\springframework\spring-jcl\6.1.8\spring-jcl-6.1.8.jar]
+[DEBUG]   (f) compileSourceRoots = [E:\trea-code\heritage_pro\heritage-user-service\src\main\java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) createMissingPackageInfoClass = true
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) debugFileName = javac
+[DEBUG]   (f) enablePreview = false
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) fileExtensions = [jar, class]
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) forceLegacyJavacApi = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedSourcesDirectory = E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile {execution: default-compile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[DEBUG]   (f) parameters = true
+[DEBUG]   (f) project = MavenProject: edu.aysf:heritage-user-service:1.0-SNAPSHOT @ E:\trea-code\heritage_pro\heritage-user-service\pom.xml
+[DEBUG]   (f) projectArtifact = edu.aysf:heritage-user-service:jar:1.0-SNAPSHOT
+[DEBUG]   (s) release = 17
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@765d55d5
+[DEBUG]   (f) showCompilationChanges = false
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = true
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 17
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 17
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Adding E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations to compile source roots:
+  E:\trea-code\heritage_pro\heritage-user-service\src\main\java
+[DEBUG] New compile source roots:
+  E:\trea-code\heritage_pro\heritage-user-service\src\main\java
+  E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\config\FeignConfig.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\controller\UserController.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\entity\UserEntity.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\service\UserService.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\feign\fallback\AccountFeignFallback.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\util\JwtUtil.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\UserApplication.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\dao\UserDao.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\feign\AccountFeignClient.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\config\SwaggerConfig.java
+[INFO] 	Stale source detected: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\service\impl\UserServiceImpl.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\config\FeignConfig.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\config\SwaggerConfig.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\controller\UserController.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\dao\UserDao.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\entity\UserEntity.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\feign\AccountFeignClient.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\feign\fallback\AccountFeignFallback.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\service\impl\UserServiceImpl.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\service\UserService.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\UserApplication.java
+[INFO] 	Input tree files (+): E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\util\JwtUtil.java
+[INFO] Recompiling the module because of changed source code.
+[DEBUG] Classpath:
+[DEBUG]  E:\trea-code\heritage_pro\heritage-user-service\target\classes
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-webflux\3.3.0\spring-boot-starter-webflux-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter\3.3.0\spring-boot-starter-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot\3.3.0\spring-boot-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-context\6.1.8\spring-context-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-expression\6.1.8\spring-expression-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-logging\3.3.0\spring-boot-starter-logging-3.3.0.jar
+[DEBUG]  E:\mvn_resp\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar
+[DEBUG]  E:\mvn_resp\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar
+[DEBUG]  E:\mvn_resp\org\apache\logging\log4j\log4j-to-slf4j\2.23.1\log4j-to-slf4j-2.23.1.jar
+[DEBUG]  E:\mvn_resp\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar
+[DEBUG]  E:\mvn_resp\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar
+[DEBUG]  E:\mvn_resp\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-json\3.3.0\spring-boot-starter-json-3.3.0.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.1\jackson-datatype-jdk8-2.17.1.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.1\jackson-datatype-jsr310-2.17.1.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.1\jackson-module-parameter-names-2.17.1.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-reactor-netty\3.3.0\spring-boot-starter-reactor-netty-3.3.0.jar
+[DEBUG]  E:\mvn_resp\io\projectreactor\netty\reactor-netty-http\1.1.19\reactor-netty-http-1.1.19.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-codec-http\4.1.110.Final\netty-codec-http-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-codec-http2\4.1.110.Final\netty-codec-http2-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-resolver-dns\4.1.110.Final\netty-resolver-dns-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-codec-dns\4.1.110.Final\netty-codec-dns-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-x86_64.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-resolver-dns-classes-macos\4.1.110.Final\netty-resolver-dns-classes-macos-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-x86_64.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-transport-classes-epoll\4.1.110.Final\netty-transport-classes-epoll-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\projectreactor\netty\reactor-netty-core\1.1.19\reactor-netty-core-1.1.19.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-handler-proxy\4.1.110.Final\netty-handler-proxy-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-codec-socks\4.1.110.Final\netty-codec-socks-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-web\6.1.8\spring-web-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-beans\6.1.8\spring-beans-6.1.8.jar
+[DEBUG]  E:\mvn_resp\io\micrometer\micrometer-observation\1.13.0\micrometer-observation-1.13.0.jar
+[DEBUG]  E:\mvn_resp\io\micrometer\micrometer-commons\1.13.0\micrometer-commons-1.13.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-webflux\6.1.8\spring-webflux-6.1.8.jar
+[DEBUG]  E:\mvn_resp\io\projectreactor\reactor-core\3.6.6\reactor-core-3.6.6.jar
+[DEBUG]  E:\mvn_resp\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar
+[DEBUG]  E:\mvn_resp\edu\aysf\heritage-common\1.0-SNAPSHOT\heritage-common-1.0-SNAPSHOT.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-validation\3.3.0\spring-boot-starter-validation-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\apache\tomcat\embed\tomcat-embed-el\10.1.24\tomcat-embed-el-10.1.24.jar
+[DEBUG]  E:\mvn_resp\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar
+[DEBUG]  E:\mvn_resp\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar
+[DEBUG]  E:\mvn_resp\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-discovery\2023.0.1.0\spring-cloud-starter-alibaba-nacos-discovery-2023.0.1.0.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\cloud\spring-cloud-alibaba-commons\2023.0.1.0\spring-cloud-alibaba-commons-2023.0.1.0.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\nacos\nacos-client\2.3.2\nacos-client-2.3.2.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\nacos\nacos-auth-plugin\2.3.2\nacos-auth-plugin-2.3.2.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\nacos\nacos-encryption-plugin\2.3.2\nacos-encryption-plugin-2.3.2.jar
+[DEBUG]  E:\mvn_resp\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar
+[DEBUG]  E:\mvn_resp\org\apache\httpcomponents\httpasyncclient\4.1.5\httpasyncclient-4.1.5.jar
+[DEBUG]  E:\mvn_resp\org\apache\httpcomponents\httpcore-nio\4.4.16\httpcore-nio-4.4.16.jar
+[DEBUG]  E:\mvn_resp\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar
+[DEBUG]  E:\mvn_resp\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar
+[DEBUG]  E:\mvn_resp\io\prometheus\simpleclient\0.16.0\simpleclient-0.16.0.jar
+[DEBUG]  E:\mvn_resp\io\prometheus\simpleclient_tracer_otel\0.16.0\simpleclient_tracer_otel-0.16.0.jar
+[DEBUG]  E:\mvn_resp\io\prometheus\simpleclient_tracer_common\0.16.0\simpleclient_tracer_common-0.16.0.jar
+[DEBUG]  E:\mvn_resp\io\prometheus\simpleclient_tracer_otel_agent\0.16.0\simpleclient_tracer_otel_agent-0.16.0.jar
+[DEBUG]  E:\mvn_resp\io\micrometer\micrometer-core\1.13.0\micrometer-core-1.13.0.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\spring\spring-context-support\1.0.11\spring-context-support-1.0.11.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-commons\4.1.2\spring-cloud-commons-4.1.2.jar
+[DEBUG]  E:\mvn_resp\org\springframework\security\spring-security-crypto\6.3.0\spring-security-crypto-6.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-context\4.1.2\spring-cloud-context-4.1.2.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-config\2023.0.1.0\spring-cloud-starter-alibaba-nacos-config-2023.0.1.0.jar
+[DEBUG]  E:\mvn_resp\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar
+[DEBUG]  E:\mvn_resp\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-sentinel\2023.0.1.0\spring-cloud-starter-alibaba-sentinel-2023.0.1.0.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-transport-simple-http\1.8.6\sentinel-transport-simple-http-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-transport-common\1.8.6\sentinel-transport-common-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-datasource-extension\1.8.6\sentinel-datasource-extension-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\fastjson\1.2.83_noneautotype\fastjson-1.2.83_noneautotype.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-annotation-aspectj\1.8.6\sentinel-annotation-aspectj-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-core\1.8.6\sentinel-core-1.8.6.jar
+[DEBUG]  E:\mvn_resp\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\cloud\spring-cloud-circuitbreaker-sentinel\2023.0.1.0\spring-cloud-circuitbreaker-sentinel-2023.0.1.0.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-reactor-adapter\1.8.6\sentinel-reactor-adapter-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-spring-webflux-adapter\1.8.6\sentinel-spring-webflux-adapter-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-spring-webmvc-6x-adapter\1.8.6\sentinel-spring-webmvc-6x-adapter-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-parameter-flow-control\1.8.6\sentinel-parameter-flow-control-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\googlecode\concurrentlinkedhashmap\concurrentlinkedhashmap-lru\1.4.2\concurrentlinkedhashmap-lru-1.4.2.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-cluster-server-default\1.8.6\sentinel-cluster-server-default-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-cluster-common-default\1.8.6\sentinel-cluster-common-default-1.8.6.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-handler\4.1.110.Final\netty-handler-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-resolver\4.1.110.Final\netty-resolver-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-buffer\4.1.110.Final\netty-buffer-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-codec\4.1.110.Final\netty-codec-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\csp\sentinel-cluster-client-default\1.8.6\sentinel-cluster-client-default-1.8.6.jar
+[DEBUG]  E:\mvn_resp\com\alibaba\cloud\spring-cloud-alibaba-sentinel-datasource\2023.0.1.0\spring-cloud-alibaba-sentinel-datasource-2023.0.1.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-openfeign\4.1.1\spring-cloud-starter-openfeign-4.1.1.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-starter\4.1.2\spring-cloud-starter-4.1.2.jar
+[DEBUG]  E:\mvn_resp\org\springframework\security\spring-security-rsa\1.1.2\spring-security-rsa-1.1.2.jar
+[DEBUG]  E:\mvn_resp\org\bouncycastle\bcprov-jdk18on\1.77\bcprov-jdk18on-1.77.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-openfeign-core\4.1.1\spring-cloud-openfeign-core-4.1.1.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-aop\3.3.0\spring-boot-starter-aop-3.3.0.jar
+[DEBUG]  E:\mvn_resp\io\github\openfeign\form\feign-form-spring\3.8.0\feign-form-spring-3.8.0.jar
+[DEBUG]  E:\mvn_resp\io\github\openfeign\form\feign-form\3.8.0\feign-form-3.8.0.jar
+[DEBUG]  E:\mvn_resp\commons-fileupload\commons-fileupload\1.5\commons-fileupload-1.5.jar
+[DEBUG]  E:\mvn_resp\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar
+[DEBUG]  E:\mvn_resp\io\github\openfeign\feign-core\13.2.1\feign-core-13.2.1.jar
+[DEBUG]  E:\mvn_resp\io\github\openfeign\feign-slf4j\13.2.1\feign-slf4j-13.2.1.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-loadbalancer\4.1.2\spring-cloud-starter-loadbalancer-4.1.2.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-loadbalancer\4.1.2\spring-cloud-loadbalancer-4.1.2.jar
+[DEBUG]  E:\mvn_resp\io\projectreactor\addons\reactor-extra\3.5.1\reactor-extra-3.5.1.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-cache\3.3.0\spring-boot-starter-cache-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-context-support\6.1.8\spring-context-support-6.1.8.jar
+[DEBUG]  E:\mvn_resp\com\stoyanr\evictor\1.0.0\evictor-1.0.0.jar
+[DEBUG]  E:\mvn_resp\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.7\mybatis-plus-spring-boot3-starter-3.5.7.jar
+[DEBUG]  E:\mvn_resp\com\baomidou\mybatis-plus\3.5.7\mybatis-plus-3.5.7.jar
+[DEBUG]  E:\mvn_resp\com\baomidou\mybatis-plus-core\3.5.7\mybatis-plus-core-3.5.7.jar
+[DEBUG]  E:\mvn_resp\com\baomidou\mybatis-plus-annotation\3.5.7\mybatis-plus-annotation-3.5.7.jar
+[DEBUG]  E:\mvn_resp\com\baomidou\mybatis-plus-extension\3.5.7\mybatis-plus-extension-3.5.7.jar
+[DEBUG]  E:\mvn_resp\org\mybatis\mybatis\3.5.16\mybatis-3.5.16.jar
+[DEBUG]  E:\mvn_resp\com\github\jsqlparser\jsqlparser\4.9\jsqlparser-4.9.jar
+[DEBUG]  E:\mvn_resp\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar
+[DEBUG]  E:\mvn_resp\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.7\mybatis-plus-spring-boot-autoconfigure-3.5.7.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-autoconfigure\3.3.0\spring-boot-autoconfigure-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-jdbc\3.3.0\spring-boot-starter-jdbc-3.3.0.jar
+[DEBUG]  E:\mvn_resp\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-jdbc\6.1.8\spring-jdbc-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\boot\spring-boot-starter-data-redis\3.3.0\spring-boot-starter-data-redis-3.3.0.jar
+[DEBUG]  E:\mvn_resp\io\lettuce\lettuce-core\6.3.2.RELEASE\lettuce-core-6.3.2.RELEASE.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-common\4.1.110.Final\netty-common-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\io\netty\netty-transport\4.1.110.Final\netty-transport-4.1.110.Final.jar
+[DEBUG]  E:\mvn_resp\org\springframework\data\spring-data-redis\3.3.0\spring-data-redis-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\data\spring-data-keyvalue\3.3.0\spring-data-keyvalue-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\data\spring-data-commons\3.3.0\spring-data-commons-3.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-tx\6.1.8\spring-tx-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-oxm\6.1.8\spring-oxm-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-aop\6.1.8\spring-aop-6.1.8.jar
+[DEBUG]  E:\mvn_resp\redis\clients\jedis\4.2.3\jedis-4.2.3.jar
+[DEBUG]  E:\mvn_resp\org\apache\commons\commons-pool2\2.12.0\commons-pool2-2.12.0.jar
+[DEBUG]  E:\mvn_resp\org\json\json\20211205\json-20211205.jar
+[DEBUG]  E:\mvn_resp\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar
+[DEBUG]  E:\mvn_resp\org\apache\skywalking\apm-toolkit-trace\9.3.0\apm-toolkit-trace-9.3.0.jar
+[DEBUG]  E:\mvn_resp\org\springdoc\springdoc-openapi-starter-webflux-ui\2.6.0\springdoc-openapi-starter-webflux-ui-2.6.0.jar
+[DEBUG]  E:\mvn_resp\org\springdoc\springdoc-openapi-starter-webflux-api\2.6.0\springdoc-openapi-starter-webflux-api-2.6.0.jar
+[DEBUG]  E:\mvn_resp\org\springdoc\springdoc-openapi-starter-common\2.6.0\springdoc-openapi-starter-common-2.6.0.jar
+[DEBUG]  E:\mvn_resp\io\swagger\core\v3\swagger-core-jakarta\2.2.22\swagger-core-jakarta-2.2.22.jar
+[DEBUG]  E:\mvn_resp\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar
+[DEBUG]  E:\mvn_resp\io\swagger\core\v3\swagger-annotations-jakarta\2.2.22\swagger-annotations-jakarta-2.2.22.jar
+[DEBUG]  E:\mvn_resp\io\swagger\core\v3\swagger-models-jakarta\2.2.22\swagger-models-jakarta-2.2.22.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.17.1\jackson-dataformat-yaml-2.17.1.jar
+[DEBUG]  E:\mvn_resp\org\webjars\swagger-ui\5.17.14\swagger-ui-5.17.14.jar
+[DEBUG]  E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-bootstrap\4.1.2\spring-cloud-starter-bootstrap-4.1.2.jar
+[DEBUG]  E:\mvn_resp\io\jsonwebtoken\jjwt-api\0.12.6\jjwt-api-0.12.6.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar
+[DEBUG]  E:\mvn_resp\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar
+[DEBUG]  E:\mvn_resp\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar
+[DEBUG]  E:\mvn_resp\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar
+[DEBUG]  E:\mvn_resp\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-core\6.1.8\spring-core-6.1.8.jar
+[DEBUG]  E:\mvn_resp\org\springframework\spring-jcl\6.1.8\spring-jcl-6.1.8.jar
+[DEBUG] Source roots:
+[DEBUG]  E:\trea-code\heritage_pro\heritage-user-service\src\main\java
+[DEBUG]  E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations
+[DEBUG] Command line options:
+[DEBUG] -d E:\trea-code\heritage_pro\heritage-user-service\target\classes -classpath E:\trea-code\heritage_pro\heritage-user-service\target\classes;E:\mvn_resp\org\springframework\boot\spring-boot-starter-webflux\3.3.0\spring-boot-starter-webflux-3.3.0.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter\3.3.0\spring-boot-starter-3.3.0.jar;E:\mvn_resp\org\springframework\boot\spring-boot\3.3.0\spring-boot-3.3.0.jar;E:\mvn_resp\org\springframework\spring-context\6.1.8\spring-context-6.1.8.jar;E:\mvn_resp\org\springframework\spring-expression\6.1.8\spring-expression-6.1.8.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-logging\3.3.0\spring-boot-starter-logging-3.3.0.jar;E:\mvn_resp\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;E:\mvn_resp\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;E:\mvn_resp\org\apache\logging\log4j\log4j-to-slf4j\2.23.1\log4j-to-slf4j-2.23.1.jar;E:\mvn_resp\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;E:\mvn_resp\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;E:\mvn_resp\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-json\3.3.0\spring-boot-starter-json-3.3.0.jar;E:\mvn_resp\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.1\jackson-datatype-jdk8-2.17.1.jar;E:\mvn_resp\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.1\jackson-datatype-jsr310-2.17.1.jar;E:\mvn_resp\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.1\jackson-module-parameter-names-2.17.1.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-reactor-netty\3.3.0\spring-boot-starter-reactor-netty-3.3.0.jar;E:\mvn_resp\io\projectreactor\netty\reactor-netty-http\1.1.19\reactor-netty-http-1.1.19.jar;E:\mvn_resp\io\netty\netty-codec-http\4.1.110.Final\netty-codec-http-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-codec-http2\4.1.110.Final\netty-codec-http2-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-resolver-dns\4.1.110.Final\netty-resolver-dns-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-codec-dns\4.1.110.Final\netty-codec-dns-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-x86_64.jar;E:\mvn_resp\io\netty\netty-resolver-dns-classes-macos\4.1.110.Final\netty-resolver-dns-classes-macos-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-x86_64.jar;E:\mvn_resp\io\netty\netty-transport-classes-epoll\4.1.110.Final\netty-transport-classes-epoll-4.1.110.Final.jar;E:\mvn_resp\io\projectreactor\netty\reactor-netty-core\1.1.19\reactor-netty-core-1.1.19.jar;E:\mvn_resp\io\netty\netty-handler-proxy\4.1.110.Final\netty-handler-proxy-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-codec-socks\4.1.110.Final\netty-codec-socks-4.1.110.Final.jar;E:\mvn_resp\org\springframework\spring-web\6.1.8\spring-web-6.1.8.jar;E:\mvn_resp\org\springframework\spring-beans\6.1.8\spring-beans-6.1.8.jar;E:\mvn_resp\io\micrometer\micrometer-observation\1.13.0\micrometer-observation-1.13.0.jar;E:\mvn_resp\io\micrometer\micrometer-commons\1.13.0\micrometer-commons-1.13.0.jar;E:\mvn_resp\org\springframework\spring-webflux\6.1.8\spring-webflux-6.1.8.jar;E:\mvn_resp\io\projectreactor\reactor-core\3.6.6\reactor-core-3.6.6.jar;E:\mvn_resp\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;E:\mvn_resp\edu\aysf\heritage-common\1.0-SNAPSHOT\heritage-common-1.0-SNAPSHOT.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-validation\3.3.0\spring-boot-starter-validation-3.3.0.jar;E:\mvn_resp\org\apache\tomcat\embed\tomcat-embed-el\10.1.24\tomcat-embed-el-10.1.24.jar;E:\mvn_resp\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar;E:\mvn_resp\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;E:\mvn_resp\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;E:\mvn_resp\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar;E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-discovery\2023.0.1.0\spring-cloud-starter-alibaba-nacos-discovery-2023.0.1.0.jar;E:\mvn_resp\com\alibaba\cloud\spring-cloud-alibaba-commons\2023.0.1.0\spring-cloud-alibaba-commons-2023.0.1.0.jar;E:\mvn_resp\com\alibaba\nacos\nacos-client\2.3.2\nacos-client-2.3.2.jar;E:\mvn_resp\com\alibaba\nacos\nacos-auth-plugin\2.3.2\nacos-auth-plugin-2.3.2.jar;E:\mvn_resp\com\alibaba\nacos\nacos-encryption-plugin\2.3.2\nacos-encryption-plugin-2.3.2.jar;E:\mvn_resp\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;E:\mvn_resp\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;E:\mvn_resp\org\apache\httpcomponents\httpasyncclient\4.1.5\httpasyncclient-4.1.5.jar;E:\mvn_resp\org\apache\httpcomponents\httpcore-nio\4.4.16\httpcore-nio-4.4.16.jar;E:\mvn_resp\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;E:\mvn_resp\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;E:\mvn_resp\io\prometheus\simpleclient\0.16.0\simpleclient-0.16.0.jar;E:\mvn_resp\io\prometheus\simpleclient_tracer_otel\0.16.0\simpleclient_tracer_otel-0.16.0.jar;E:\mvn_resp\io\prometheus\simpleclient_tracer_common\0.16.0\simpleclient_tracer_common-0.16.0.jar;E:\mvn_resp\io\prometheus\simpleclient_tracer_otel_agent\0.16.0\simpleclient_tracer_otel_agent-0.16.0.jar;E:\mvn_resp\io\micrometer\micrometer-core\1.13.0\micrometer-core-1.13.0.jar;E:\mvn_resp\com\alibaba\spring\spring-context-support\1.0.11\spring-context-support-1.0.11.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-commons\4.1.2\spring-cloud-commons-4.1.2.jar;E:\mvn_resp\org\springframework\security\spring-security-crypto\6.3.0\spring-security-crypto-6.3.0.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-context\4.1.2\spring-cloud-context-4.1.2.jar;E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-config\2023.0.1.0\spring-cloud-starter-alibaba-nacos-config-2023.0.1.0.jar;E:\mvn_resp\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;E:\mvn_resp\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;E:\mvn_resp\com\alibaba\cloud\spring-cloud-starter-alibaba-sentinel\2023.0.1.0\spring-cloud-starter-alibaba-sentinel-2023.0.1.0.jar;E:\mvn_resp\com\alibaba\csp\sentinel-transport-simple-http\1.8.6\sentinel-transport-simple-http-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-transport-common\1.8.6\sentinel-transport-common-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-datasource-extension\1.8.6\sentinel-datasource-extension-1.8.6.jar;E:\mvn_resp\com\alibaba\fastjson\1.2.83_noneautotype\fastjson-1.2.83_noneautotype.jar;E:\mvn_resp\com\alibaba\csp\sentinel-annotation-aspectj\1.8.6\sentinel-annotation-aspectj-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-core\1.8.6\sentinel-core-1.8.6.jar;E:\mvn_resp\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;E:\mvn_resp\com\alibaba\cloud\spring-cloud-circuitbreaker-sentinel\2023.0.1.0\spring-cloud-circuitbreaker-sentinel-2023.0.1.0.jar;E:\mvn_resp\com\alibaba\csp\sentinel-reactor-adapter\1.8.6\sentinel-reactor-adapter-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-spring-webflux-adapter\1.8.6\sentinel-spring-webflux-adapter-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-spring-webmvc-6x-adapter\1.8.6\sentinel-spring-webmvc-6x-adapter-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-parameter-flow-control\1.8.6\sentinel-parameter-flow-control-1.8.6.jar;E:\mvn_resp\com\googlecode\concurrentlinkedhashmap\concurrentlinkedhashmap-lru\1.4.2\concurrentlinkedhashmap-lru-1.4.2.jar;E:\mvn_resp\com\alibaba\csp\sentinel-cluster-server-default\1.8.6\sentinel-cluster-server-default-1.8.6.jar;E:\mvn_resp\com\alibaba\csp\sentinel-cluster-common-default\1.8.6\sentinel-cluster-common-default-1.8.6.jar;E:\mvn_resp\io\netty\netty-handler\4.1.110.Final\netty-handler-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-resolver\4.1.110.Final\netty-resolver-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-buffer\4.1.110.Final\netty-buffer-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-codec\4.1.110.Final\netty-codec-4.1.110.Final.jar;E:\mvn_resp\com\alibaba\csp\sentinel-cluster-client-default\1.8.6\sentinel-cluster-client-default-1.8.6.jar;E:\mvn_resp\com\alibaba\cloud\spring-cloud-alibaba-sentinel-datasource\2023.0.1.0\spring-cloud-alibaba-sentinel-datasource-2023.0.1.0.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-openfeign\4.1.1\spring-cloud-starter-openfeign-4.1.1.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-starter\4.1.2\spring-cloud-starter-4.1.2.jar;E:\mvn_resp\org\springframework\security\spring-security-rsa\1.1.2\spring-security-rsa-1.1.2.jar;E:\mvn_resp\org\bouncycastle\bcprov-jdk18on\1.77\bcprov-jdk18on-1.77.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-openfeign-core\4.1.1\spring-cloud-openfeign-core-4.1.1.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-aop\3.3.0\spring-boot-starter-aop-3.3.0.jar;E:\mvn_resp\io\github\openfeign\form\feign-form-spring\3.8.0\feign-form-spring-3.8.0.jar;E:\mvn_resp\io\github\openfeign\form\feign-form\3.8.0\feign-form-3.8.0.jar;E:\mvn_resp\commons-fileupload\commons-fileupload\1.5\commons-fileupload-1.5.jar;E:\mvn_resp\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;E:\mvn_resp\io\github\openfeign\feign-core\13.2.1\feign-core-13.2.1.jar;E:\mvn_resp\io\github\openfeign\feign-slf4j\13.2.1\feign-slf4j-13.2.1.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-loadbalancer\4.1.2\spring-cloud-starter-loadbalancer-4.1.2.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-loadbalancer\4.1.2\spring-cloud-loadbalancer-4.1.2.jar;E:\mvn_resp\io\projectreactor\addons\reactor-extra\3.5.1\reactor-extra-3.5.1.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-cache\3.3.0\spring-boot-starter-cache-3.3.0.jar;E:\mvn_resp\org\springframework\spring-context-support\6.1.8\spring-context-support-6.1.8.jar;E:\mvn_resp\com\stoyanr\evictor\1.0.0\evictor-1.0.0.jar;E:\mvn_resp\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.7\mybatis-plus-spring-boot3-starter-3.5.7.jar;E:\mvn_resp\com\baomidou\mybatis-plus\3.5.7\mybatis-plus-3.5.7.jar;E:\mvn_resp\com\baomidou\mybatis-plus-core\3.5.7\mybatis-plus-core-3.5.7.jar;E:\mvn_resp\com\baomidou\mybatis-plus-annotation\3.5.7\mybatis-plus-annotation-3.5.7.jar;E:\mvn_resp\com\baomidou\mybatis-plus-extension\3.5.7\mybatis-plus-extension-3.5.7.jar;E:\mvn_resp\org\mybatis\mybatis\3.5.16\mybatis-3.5.16.jar;E:\mvn_resp\com\github\jsqlparser\jsqlparser\4.9\jsqlparser-4.9.jar;E:\mvn_resp\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar;E:\mvn_resp\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.7\mybatis-plus-spring-boot-autoconfigure-3.5.7.jar;E:\mvn_resp\org\springframework\boot\spring-boot-autoconfigure\3.3.0\spring-boot-autoconfigure-3.3.0.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-jdbc\3.3.0\spring-boot-starter-jdbc-3.3.0.jar;E:\mvn_resp\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;E:\mvn_resp\org\springframework\spring-jdbc\6.1.8\spring-jdbc-6.1.8.jar;E:\mvn_resp\org\springframework\boot\spring-boot-starter-data-redis\3.3.0\spring-boot-starter-data-redis-3.3.0.jar;E:\mvn_resp\io\lettuce\lettuce-core\6.3.2.RELEASE\lettuce-core-6.3.2.RELEASE.jar;E:\mvn_resp\io\netty\netty-common\4.1.110.Final\netty-common-4.1.110.Final.jar;E:\mvn_resp\io\netty\netty-transport\4.1.110.Final\netty-transport-4.1.110.Final.jar;E:\mvn_resp\org\springframework\data\spring-data-redis\3.3.0\spring-data-redis-3.3.0.jar;E:\mvn_resp\org\springframework\data\spring-data-keyvalue\3.3.0\spring-data-keyvalue-3.3.0.jar;E:\mvn_resp\org\springframework\data\spring-data-commons\3.3.0\spring-data-commons-3.3.0.jar;E:\mvn_resp\org\springframework\spring-tx\6.1.8\spring-tx-6.1.8.jar;E:\mvn_resp\org\springframework\spring-oxm\6.1.8\spring-oxm-6.1.8.jar;E:\mvn_resp\org\springframework\spring-aop\6.1.8\spring-aop-6.1.8.jar;E:\mvn_resp\redis\clients\jedis\4.2.3\jedis-4.2.3.jar;E:\mvn_resp\org\apache\commons\commons-pool2\2.12.0\commons-pool2-2.12.0.jar;E:\mvn_resp\org\json\json\20211205\json-20211205.jar;E:\mvn_resp\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;E:\mvn_resp\org\apache\skywalking\apm-toolkit-trace\9.3.0\apm-toolkit-trace-9.3.0.jar;E:\mvn_resp\org\springdoc\springdoc-openapi-starter-webflux-ui\2.6.0\springdoc-openapi-starter-webflux-ui-2.6.0.jar;E:\mvn_resp\org\springdoc\springdoc-openapi-starter-webflux-api\2.6.0\springdoc-openapi-starter-webflux-api-2.6.0.jar;E:\mvn_resp\org\springdoc\springdoc-openapi-starter-common\2.6.0\springdoc-openapi-starter-common-2.6.0.jar;E:\mvn_resp\io\swagger\core\v3\swagger-core-jakarta\2.2.22\swagger-core-jakarta-2.2.22.jar;E:\mvn_resp\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;E:\mvn_resp\io\swagger\core\v3\swagger-annotations-jakarta\2.2.22\swagger-annotations-jakarta-2.2.22.jar;E:\mvn_resp\io\swagger\core\v3\swagger-models-jakarta\2.2.22\swagger-models-jakarta-2.2.22.jar;E:\mvn_resp\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.17.1\jackson-dataformat-yaml-2.17.1.jar;E:\mvn_resp\org\webjars\swagger-ui\5.17.14\swagger-ui-5.17.14.jar;E:\mvn_resp\org\springframework\cloud\spring-cloud-starter-bootstrap\4.1.2\spring-cloud-starter-bootstrap-4.1.2.jar;E:\mvn_resp\io\jsonwebtoken\jjwt-api\0.12.6\jjwt-api-0.12.6.jar;E:\mvn_resp\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;E:\mvn_resp\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;E:\mvn_resp\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar;E:\mvn_resp\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;E:\mvn_resp\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;E:\mvn_resp\org\springframework\spring-core\6.1.8\spring-core-6.1.8.jar;E:\mvn_resp\org\springframework\spring-jcl\6.1.8\spring-jcl-6.1.8.jar; -sourcepath E:\trea-code\heritage_pro\heritage-user-service\src\main\java;E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations; -s E:\trea-code\heritage_pro\heritage-user-service\target\generated-sources\annotations -g -parameters --release 17 -encoding UTF-8 -XDuseUnsharedTable=true
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 11 source files with javac [debug parameters release 17] to target\classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[INFO] /E:/trea-code/heritage_pro/heritage-user-service/src/main/java/org/aysf/util/JwtUtil.java: E:\trea-code\heritage_pro\heritage-user-service\src\main\java\org\aysf\util\JwtUtil.java使用或覆盖了已过时的 API。
+[INFO] /E:/trea-code/heritage_pro/heritage-user-service/src/main/java/org/aysf/util/JwtUtil.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /E:/trea-code/heritage_pro/heritage-user-service/src/main/java/org/aysf/util/JwtUtil.java:[48,20] 找不到符号
+  符号:   方法 parserBuilder()
+  位置: 类 io.jsonwebtoken.Jwts
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.455 s
+[INFO] Finished at: 2026-01-17T17:08:26+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project heritage-user-service: Compilation failure
+[ERROR] /E:/trea-code/heritage_pro/heritage-user-service/src/main/java/org/aysf/util/JwtUtil.java:[48,20] 找不到符号
+[ERROR]   符号:   方法 parserBuilder()
+[ERROR]   位置: 类 io.jsonwebtoken.Jwts
+[ERROR] 
+[ERROR] -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project heritage-user-service: Compilation failure
+/E:/trea-code/heritage_pro/heritage-user-service/src/main/java/org/aysf/util/JwtUtil.java:[48,20] 找不到符号
+  符号:   方法 parserBuilder()
+  位置: 类 io.jsonwebtoken.Jwts
+
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:333)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:569)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+Caused by: org.apache.maven.plugin.compiler.CompilationFailureException: Compilation failure
+/E:/trea-code/heritage_pro/heritage-user-service/src/main/java/org/aysf/util/JwtUtil.java:[48,20] 找不到符号
+  符号:   方法 parserBuilder()
+  位置: 类 io.jsonwebtoken.Jwts
+
+    at org.apache.maven.plugin.compiler.AbstractCompilerMojo.execute (AbstractCompilerMojo.java:1309)
+    at org.apache.maven.plugin.compiler.CompilerMojo.execute (CompilerMojo.java:215)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:569)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[ERROR] 
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[DEBUG] Shutting down adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[DEBUG] Shutting down 'file-lock' factory
+[DEBUG] Shutting down 'rwlock-local' factory
+[DEBUG] Shutting down 'semaphore-local' factory
+[DEBUG] Shutting down 'noop' factory

@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: user-service
+  cloud:
+    openfeign:
+      client:
+        config:
+          default:
+            connect-timeout: 10000
+            read-timeout: 10000
+      circuitbreaker:
+        enabled: true  # 启用 Spring Cloud CircuitBreaker（对接 Sentinel）
+
+# Feign 自定义服务地址（开发用）
+feign:
+  account-service:
+    url: http://localhost:8086
+  client:
+    config:
+      default:
+        logger-level: FULL
+
+# Sentinel 配置（可选）
+spring:
+  cloud:
+    sentinel:
+      transport:
+        dashboard: localhost:8080  # Sentinel 控制台地址

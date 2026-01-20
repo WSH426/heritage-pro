@@ -17,11 +17,6 @@
         <module>heritage-heritage-service</module>
         <module>heritage-artist-service</module>
         <module>heritage-resource-service</module>
-        <module>heritage-common</module>
-        <module>heritage-user-service</module>
-        <module>heritage-heritage-service</module>
-        <module>heritage-artist-service</module>
-        <module>heritage-resource-service</module>
     </modules>
 
     <properties>
@@ -34,7 +29,7 @@
         <spring-cloud-alibaba.version>2023.0.1.0</spring-cloud-alibaba.version>
         <mybatis-plus.version>3.5.7</mybatis-plus.version>
         <skywalking.version>9.3.0</skywalking.version>
-        <springdoc.version>2.4.0</springdoc.version>
+        <springdoc.version>2.6.0</springdoc.version>
         <mysql.version>8.2.0</mysql.version>
         <jedis.version>4.2.3</jedis.version>
     </properties>
@@ -47,7 +42,7 @@
         <relativePath/>
     </parent>
 
-    <!-- ✅ 使用 dependencyManagement 统一管理依赖版本 -->
+    <!--  使用 dependencyManagement 统一管理依赖版本 -->
     <dependencyManagement>
         <dependencies>
             <!-- Spring Cloud BOM -->
@@ -66,6 +61,25 @@
                 <version>${spring-cloud-alibaba.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+
+            <!--  新增：统一管理 JJWT 版本（关键！） -->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-api</artifactId>
+                <version>0.12.6</version>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-impl</artifactId>
+                <version>0.12.6</version>
+                <scope>runtime</scope>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-jackson</artifactId>
+                <version>0.12.6</version>
+                <scope>runtime</scope>
             </dependency>
         </dependencies>
     </dependencyManagement>
