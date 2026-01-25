@@ -1,0 +1,30 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+*.iws
+out/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment config (SENSITIVE!)
+huanjing/
+bootstrap.yml
+application.properties
+application.yml
+application-*.yml
+application-*.properties
+
+# Keep maven wrapper jar if used
+!.mvn/wrapper/maven-wrapper.jar
