@@ -31,6 +31,8 @@ public interface ArtistDao {
     // 更新状态
     int updateStatus(@Param("artistId") Long artistId, @Param("status") Integer status);
 
+    int toggleStatus(@Param("artistId") Long artistId);
+
     // 逻辑删除
     int delete(@Param("artistId") Long artistId);
 }

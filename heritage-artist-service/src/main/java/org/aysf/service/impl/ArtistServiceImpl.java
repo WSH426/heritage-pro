@@ -60,6 +60,23 @@ public class ArtistServiceImpl implements ArtistService {
 
     @Transactional
     @Override
+    public boolean toggleStatus(Long id) {
+        // 先查出当前状态
+        ArtistEntity artist = artistDao.selectById(id);
+        if (artist == null || artist.getIsDelete() == 1) {
+            return false; // 不存在或已删除
+        }
+
+        // 翻转状态：0 → 1，1 → 0
+        Integer newStatus = (artist.getStatus() == 1) ? 0 : 1;
+
+        // 更新状态
+        int result = artistDao.updateStatus(id, newStatus);
+        return result > 0;
+    }
+
+    @Transactional
+    @Override
     public boolean deleteArtist(Long id) {
         int result = artistDao.delete(id);
         return result > 0;

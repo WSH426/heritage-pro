@@ -2,7 +2,6 @@
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="org.aysf.dao.ArtistDao">
 
-    <!-- 字段映射（可选，但推荐） -->
     <resultMap id="ArtistResultMap" type="org.aysf.entity.ArtistEntity">
         <id property="artistId" column="artist_id"/>
         <result property="userId" column="user_id"/>
@@ -16,7 +15,6 @@
         <result property="isDelete" column="is_delete"/>
     </resultMap>
 
-    <!-- 1. 根据 ID 查询（未删除） -->
     <select id="selectById" resultMap="ArtistResultMap">
         SELECT *
         FROM heritage_artist
@@ -24,10 +22,9 @@
           AND is_delete = 0
     </select>
 
-    <!-- 2. 条件分页查询 -->
     <select id="selectByConditions" resultMap="ArtistResultMap">
         SELECT *
-        FROM t_heritage_artist
+        FROM heritage_artist
         WHERE is_delete = 0
         <if test="heritageId != null and heritageId > 0">
             AND heritage_id = #{heritageId}
@@ -39,10 +36,9 @@
         LIMIT #{offset}, #{limit}
     </select>
 
-    <!-- 3. 条件计数 -->
     <select id="countByConditions" resultType="long">
         SELECT COUNT(*)
-        FROM t_heritage_artist
+        FROM heritage_artist
         WHERE is_delete = 0
         <if test="heritageId != null and heritageId > 0">
             AND heritage_id = #{heritageId}
@@ -52,7 +48,6 @@
         </if>
     </select>
 
-    <!-- 4. 插入 -->
     <insert id="insert" useGeneratedKeys="true" keyProperty="artistId">
         INSERT INTO heritage_artist (
             user_id, heritage_id, artist_name, introduction,
@@ -63,7 +58,6 @@
                  )
     </insert>
 
-    <!-- 5. 更新（只更新部分字段） -->
     <update id="update">
         UPDATE heritage_artist
         SET
@@ -76,7 +70,6 @@
           AND is_delete = 0
     </update>
 
-    <!-- 6. 更新状态 -->
     <update id="updateStatus">
         UPDATE heritage_artist
         SET status = #{status}, update_time = NOW()
@@ -84,7 +77,15 @@
           AND is_delete = 0
     </update>
 
-    <!-- 7. 逻辑删除 -->
+    <update id="toggleStatus">
+        UPDATE heritage_artist
+        SET
+            status = CASE WHEN status = 1 THEN 0 ELSE 1 END,
+            update_time = NOW()
+        WHERE artist_id = #{artistId}
+          AND is_delete = 0
+    </update>
+
     <update id="delete">
         UPDATE heritage_artist
         SET is_delete = 1, update_time = NOW()

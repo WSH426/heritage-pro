@@ -20,4 +20,6 @@ public interface ArtistService {
     boolean deleteArtist(Long id);
 
     boolean createArtist(ArtistEntity artist);
+
+    boolean toggleStatus(Long id);
 }

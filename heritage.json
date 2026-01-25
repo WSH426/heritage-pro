@@ -1,0 +1,208 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "非遗项目管理 API",
+    "description": "heritage-service 非遗项目模块接口",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "{{baseUrl}}",
+      "description": "本地开发环境",
+      "variables": {
+        "baseUrl": {
+          "default": "http://localhost:8085"
+        }
+      }
+    }
+  ],
+  "paths": {
+    "/api/heritages": {
+      "get": {
+        "tags": ["非遗项目管理"],
+        "summary": "获取所有非遗项目列表",
+        "responses": {
+          "200": {
+            "description": "成功返回非遗项目列表",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": { "$ref": "#/components/schemas/Heritage" }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["非遗项目管理"],
+        "summary": "创建新的非遗项目",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/Heritage" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "成功创建非遗项目",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "非遗项目创建成功"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/heritages/{id}": {
+      "get": {
+        "tags": ["非遗项目管理"],
+        "summary": "根据ID获取非遗项目详情",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "example": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/Heritage" }
+              }
+            }
+          },
+          "404": {
+            "description": "非遗项目不存在或已删除"
+          }
+        }
+      },
+      "put": {
+        "tags": ["非遗项目管理"],
+        "summary": "更新非遗项目信息",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "example": 1
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/Heritage" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "更新成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "更新成功"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "非遗项目不存在或参数错误"
+          }
+        }
+      },
+      "delete": {
+        "tags": ["非遗项目管理"],
+        "summary": "逻辑删除非遗项目",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "example": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "删除成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "删除成功"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "非遗项目不存在"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Heritage": {
+        "type": "object",
+        "properties": {
+          "heritageId": {
+            "type": "integer",
+            "example": 1
+          },
+          "heritageName": {
+            "type": "string",
+            "example": "京剧表演"
+          },
+          "heritageType": {
+            "type": "string",
+            "example": "传统戏剧"
+          },
+          "description": {
+            "type": "string",
+            "example": "京剧，又称平剧、京戏等，是中国影响最大的戏曲剧种..."
+          },
+          "province": {
+            "type": "string",
+            "example": "北京市"
+          },
+          "city": {
+            "type": "string",
+            "example": "北京市"
+          },
+          "district": {
+            "type": "string",
+            "example": "东城区"
+          },
+          "status": {
+            "type": "integer",
+            "enum": [0, 1],
+            "example": 1
+          }
+        }
+      }
+    }
+  }
+}

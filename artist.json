@@ -1,0 +1,370 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "传承人管理 API",
+    "description": "heritage-artist-service 传承人模块接口",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "{{baseUrl}}",
+      "description": "本地开发环境",
+      "variables": {
+        "baseUrl": {
+          "default": "http://localhost:8085"
+        }
+      }
+    }
+  ],
+  "paths": {
+    "/api/artists": {
+      "post": {
+        "tags": ["传承人管理"],
+        "summary": "创建传承人",
+        "description": "关联用户与非遗项目，创建传承人记录",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ArtistEntityCreate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "创建成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "传承人创建成功"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数错误或关联用户/非遗项目不存在"
+          }
+        }
+      },
+      "get": {
+        "tags": ["传承人管理"],
+        "summary": "分页查询传承人列表",
+        "parameters": [
+          {
+            "name": "heritageId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "example": 2
+            }
+          },
+          {
+            "name": "userId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "example": "c237f2b07c5a461eaeb1b347b20304e6"
+            }
+          },
+          {
+            "name": "pageNum",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "example": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 10,
+              "example": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer", "example": 200 },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "list": {
+                          "type": "array",
+                          "items": { "$ref": "#/components/schemas/ArtistEntity" }
+                        },
+                        "total": { "type": "integer", "example": 8 },
+                        "pageNum": { "type": "integer", "example": 1 },
+                        "pageSize": { "type": "integer", "example": 10 }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/artists/{id}": {
+      "get": {
+        "tags": ["传承人管理"],
+        "summary": "根据ID获取传承人详情",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "example": 2
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ArtistEntity"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "传承人不存在或已删除"
+          }
+        }
+      },
+      "put": {
+        "tags": ["传承人管理"],
+        "summary": "更新传承人信息",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "example": 2
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ArtistEntityUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "更新成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "更新成功"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "传承人不存在或参数错误"
+          }
+        }
+      },
+      "delete": {
+        "tags": ["传承人管理"],
+        "summary": "逻辑删除传承人",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "example": 2
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "删除成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "删除成功"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "传承人不存在"
+          }
+        }
+      }
+    },
+    "/api/artists/{id}/status": {
+      "patch": {
+        "tags": ["传承人管理"],
+        "summary": "启用/禁用传承人",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "example": 2
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "enum": [0, 1],
+              "example": 0
+            },
+            "description": "0: 禁用, 1: 启用"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "状态更新成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "状态更新成功"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "状态值无效或传承人不存在"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ArtistEntityCreate": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "string",
+            "example": "c237f2b07c5a461eaeb1b347b20304e6"
+          },
+          "heritageId": {
+            "type": "integer",
+            "example": 2
+          },
+          "artistName": {
+            "type": "string",
+            "example": "张三"
+          },
+          "introduction": {
+            "type": "string",
+            "example": "剪纸艺术代表性传承人"
+          },
+          "certificateNo": {
+            "type": "string",
+            "example": "ZJ2020002"
+          }
+        },
+        "required": ["userId", "heritageId", "artistName"]
+      },
+      "ArtistEntityUpdate": {
+        "type": "object",
+        "properties": {
+          "artistName": {
+            "type": "string",
+            "example": "张三（更新版）"
+          },
+          "introduction": {
+            "type": "string",
+            "example": "更新后的简介..."
+          },
+          "certificateNo": {
+            "type": "string",
+            "example": "ZJ2020002-REV1"
+          },
+          "status": {
+            "type": "integer",
+            "enum": [0, 1],
+            "example": 1
+          }
+        }
+      },
+      "ArtistEntity": {
+        "type": "object",
+        "properties": {
+          "artistId": {
+            "type": "integer",
+            "example": 2
+          },
+          "userId": {
+            "type": "string",
+            "example": "c237f2b07c5a461eaeb1b347b20304e6"
+          },
+          "heritageId": {
+            "type": "integer",
+            "example": 2
+          },
+          "artistName": {
+            "type": "string",
+            "example": "张三"
+          },
+          "introduction": {
+            "type": "string",
+            "example": "张三是剪纸艺术的代表性传承人..."
+          },
+          "certificateNo": {
+            "type": "string",
+            "example": "ZJ2020002"
+          },
+          "status": {
+            "type": "integer",
+            "enum": [0, 1],
+            "example": 1
+          },
+          "createTime": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2025-02-02T00:00:00"
+          },
+          "updateTime": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2025-02-02T00:00:00"
+          }
+        }
+      }
+    }
+  }
+}

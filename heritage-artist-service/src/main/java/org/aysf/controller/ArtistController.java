@@ -94,21 +94,22 @@ public class ArtistController {
             return ResponseEntity.badRequest().body(Map.of("code", 400, "message", "更新失败，传承人可能不存在"));
         }
     }
-
     /**
-     * 启用/禁用传承人
+     * 切换传承人状态（启用 ↔ 禁用）
      */
-    @Operation(summary = "启用或禁用传承人")
+    @Operation(summary = "切换传承人状态")
     @PatchMapping("/{id}/status")
-    public ResponseEntity<?> updateStatus(@PathVariable Long id, @RequestParam Integer status) {
-        if (status == null || (status != 0 && status != 1)) {
-            return ResponseEntity.badRequest().body(Map.of("code", 400, "message", "状态值必须为 0（禁用）或 1（启用）"));
-        }
-        boolean success = artistService.updateStatus(id, status);
-        if (success) {
-            return ResponseEntity.ok(Map.of("code", 200, "message", "状态更新成功"));
-        } else {
-            return ResponseEntity.status(404).body(Map.of("code", 404, "message", "传承人不存在"));
+    public ResponseEntity<?> toggleStatus(@PathVariable Long id) {
+        try {
+            boolean success = artistService.toggleStatus(id); // 改为 toggleStatus
+            if (success) {
+                return ResponseEntity.ok(Map.of("code", 200, "message", "状态切换成功"));
+            } else {
+                return ResponseEntity.status(404).body(Map.of("code", 404, "message", "传承人不存在或已删除"));
+            }
+        } catch (Exception e) {
+            log.error("切换传承人状态异常", e);
+            return ResponseEntity.status(500).body(Map.of("code", 500, "message", "系统异常"));
         }
     }
 

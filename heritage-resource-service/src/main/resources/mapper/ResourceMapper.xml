@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.aysf.dao.ResourceDao">
+
+    <resultMap id="ResourceResultMap" type="org.aysf.entity.ResourceEntity">
+        <id column="resource_id" property="resourceId"/>
+        <result column="user_id" property="userId"/>
+        <result column="heritage_id" property="heritageId"/>
+        <result column="resource_name" property="resourceName"/>
+        <result column="resource_type" property="resourceType"/>
+        <result column="file_extension" property="fileExtension"/>
+        <result column="file_size" property="fileSize"/>
+        <result column="cdn_url" property="cdnUrl"/>
+        <result column="local_path" property="localPath"/>
+        <result column="description" property="description"/>
+        <result column="audit_status" property="auditStatus"/>
+        <result column="share_status" property="shareStatus"/>
+        <result column="view_count" property="viewCount"/>
+        <result column="download_count" property="downloadCount"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="is_delete" property="isDelete"/>
+    </resultMap>
+
+    <select id="selectById" resultMap="ResourceResultMap">
+        SELECT * FROM resource
+        WHERE resource_id = #{resourceId} AND is_delete = 0
+    </select>
+
+    <select id="selectByConditions" resultMap="ResourceResultMap">
+        SELECT * FROM resource
+        WHERE is_delete = 0
+        <if test="userId != null and userId != ''">
+            AND user_id = #{userId}
+        </if>
+        <if test="heritageId != null">
+            AND heritage_id = #{heritageId}
+        </if>
+        <if test="resourceType != null and resourceType != ''">
+            AND resource_type LIKE CONCAT('%', #{resourceType}, '%')
+        </if>
+        <if test="auditStatus != null">
+            AND audit_status = #{auditStatus}
+        </if>
+        <if test="shareStatus != null">
+            AND share_status = #{shareStatus}
+        </if>
+        ORDER BY create_time DESC
+        LIMIT #{offset}, #{limit}
+    </select>
+
+    <select id="countByConditions" resultType="long">
+        SELECT COUNT(*) FROM resource
+        WHERE is_delete = 0
+        <if test="userId != null and userId != ''">
+            AND user_id = #{userId}
+        </if>
+        <if test="heritageId != null">
+            AND heritage_id = #{heritageId}
+        </if>
+        <if test="resourceType != null and resourceType != ''">
+            AND resource_type LIKE CONCAT('%', #{resourceType}, '%')
+        </if>
+        <if test="auditStatus != null">
+            AND audit_status = #{auditStatus}
+        </if>
+        <if test="shareStatus != null">
+            AND share_status = #{shareStatus}
+        </if>
+    </select>
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="resourceId">
+        INSERT INTO resource (
+            user_id, heritage_id, resource_name, resource_type,
+            file_extension, file_size, cdn_url, local_path,
+            description, audit_status, share_status,
+            view_count, download_count, create_time, update_time, is_delete
+        ) VALUES (
+                     #{userId}, #{heritageId}, #{resourceName}, #{resourceType},
+                     #{fileExtension}, #{fileSize}, #{cdnUrl}, #{localPath},
+                     #{description}, #{auditStatus}, #{shareStatus},
+                     #{viewCount}, #{downloadCount}, NOW(), NOW(), #{isDelete}
+                 )
+    </insert>
+
+    <update id="update">
+        UPDATE resource
+        <set>
+            <if test="resourceName != null">resource_name = #{resourceName},</if>
+            <if test="resourceType != null">resource_type = #{resourceType},</if>
+            <if test="fileExtension != null">file_extension = #{fileExtension},</if>
+            <if test="fileSize != null">file_size = #{fileSize},</if>
+            <if test="cdnUrl != null">cdn_url = #{cdnUrl},</if>
+            <if test="localPath != null">local_path = #{localPath},</if>
+            <if test="description != null">description = #{description},</if>
+            <if test="auditStatus != null">audit_status = #{auditStatus},</if>
+            <if test="shareStatus != null">share_status = #{shareStatus},</if>
+            <if test="viewCount != null">view_count = #{viewCount},</if>
+            <if test="downloadCount != null">download_count = #{downloadCount},</if>
+            update_time = NOW()
+        </set>
+        WHERE resource_id = #{resourceId} AND is_delete = 0
+    </update>
+
+<!--    <update id="update">-->
+<!--        UPDATE resource-->
+<!--        SET-->
+<!--            resource_name = #{resourceName},-->
+<!--            resource_type = #{resourceType},-->
+<!--            file_extension = #{fileExtension},-->
+<!--            file_size = #{fileSize},-->
+<!--            cdn_url = #{cdnUrl},-->
+<!--            local_path = #{localPath},-->
+<!--            description = #{description},-->
+<!--            audit_status = #{auditStatus},-->
+<!--            share_status = #{shareStatus},-->
+<!--            update_time = NOW()-->
+<!--        WHERE resource_id = #{resourceId} AND is_delete = 0-->
+<!--    </update>-->
+
+    <update id="updateAuditStatus">
+        UPDATE resource
+        SET audit_status = #{auditStatus}, update_time = NOW()
+        WHERE resource_id = #{resourceId} AND is_delete = 0
+    </update>
+
+    <update id="updateShareStatus">
+        UPDATE resource
+        SET share_status = #{shareStatus}, update_time = NOW()
+        WHERE resource_id = #{resourceId} AND is_delete = 0
+    </update>
+
+    <update id="incrementViewCount">
+        UPDATE resource
+        SET view_count = view_count + 1, update_time = NOW()
+        WHERE resource_id = #{resourceId} AND is_delete = 0
+    </update>
+
+    <update id="incrementDownloadCount">
+        UPDATE resource
+        SET download_count = download_count + 1, update_time = NOW()
+        WHERE resource_id = #{resourceId} AND is_delete = 0
+    </update>
+
+    <update id="delete">
+        UPDATE resource
+        SET is_delete = 1, update_time = NOW()
+        WHERE resource_id = #{resourceId}
+    </update>
+
+</mapper>
