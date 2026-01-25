@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.aysf.dao.HeritageDao">
+
+    <!-- 字段映射（可选，但推荐明确写出） -->
+    <resultMap id="HeritageResultMap" type="org.aysf.entity.HeritageEntity">
+        <id column="heritage_id" property="heritageId"/>
+        <result column="heritage_name" property="heritageName"/>
+        <result column="heritage_type" property="heritageType"/>
+        <result column="description" property="description"/>
+        <result column="province" property="province"/>
+        <result column="city" property="city"/>
+        <result column="district" property="district"/>
+        <result column="status" property="status"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="is_delete" property="isDelete"/>
+    </resultMap>
+
+    <!-- 根据 ID 查询（排除已删除） -->
+    <select id="selectById" resultMap="HeritageResultMap">
+        SELECT *
+        FROM heritage
+        WHERE heritage_id = #{heritageId}
+          AND is_delete = 0
+    </select>
+
+    <!-- 条件分页查询 -->
+    <select id="selectByConditions" resultMap="HeritageResultMap">
+        SELECT *
+        FROM heritage
+        WHERE is_delete = 0
+        <if test="heritageType != null and heritageType != ''">
+            AND heritage_type LIKE CONCAT('%', #{heritageType}, '%')
+        </if>
+        <if test="province != null and province != ''">
+            AND province LIKE CONCAT('%', #{province}, '%')
+        </if>
+        ORDER BY create_time DESC
+        LIMIT #{offset}, #{limit}
+    </select>
+
+    <!-- 条件计数 -->
+    <select id="countByConditions" resultType="long">
+        SELECT COUNT(*)
+        FROM heritage
+        WHERE is_delete = 0
+        <if test="heritageType != null and heritageType != ''">
+            AND heritage_type LIKE CONCAT('%', #{heritageType}, '%')
+        </if>
+        <if test="province != null and province != ''">
+            AND province LIKE CONCAT('%', #{province}, '%')
+        </if>
+    </select>
+
+    <!-- 插入非遗项目 -->
+    <insert id="insert" useGeneratedKeys="true" keyProperty="heritageId">
+        INSERT INTO heritage (
+            heritage_name,
+            heritage_type,
+            description,
+            province,
+            city,
+            district,
+            status,
+            create_time,
+            update_time,
+            is_delete
+        ) VALUES (
+                     #{heritageName},
+                     #{heritageType},
+                     #{description},
+                     #{province},
+                     #{city},
+                     #{district},
+                     #{status},
+                     NOW(),
+                     NOW(),
+                     #{isDelete}
+                 )
+    </insert>
+
+    <!-- 更新非遗项目（仅更新非空字段，但为简化，此处更新全部可变字段） -->
+    <update id="update">
+        UPDATE heritage
+        SET
+            heritage_name = #{heritageName},
+            heritage_type = #{heritageType},
+            description = #{description},
+            province = #{province},
+            city = #{city},
+            district = #{district},
+            status = #{status},
+            update_time = NOW()
+        WHERE heritage_id = #{heritageId}
+          AND is_delete = 0
+    </update>
+
+    <!-- 更新状态 -->
+    <update id="updateStatus">
+        UPDATE heritage
+        SET status = #{status}, update_time = NOW()
+        WHERE heritage_id = #{heritageId}
+          AND is_delete = 0
+    </update>
+
+    <!-- 逻辑删除 -->
+    <update id="delete">
+        UPDATE heritage
+        SET is_delete = 1, update_time = NOW()
+        WHERE heritage_id = #{heritageId}
+    </update>
+
+</mapper>

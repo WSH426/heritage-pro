@@ -1,0 +1,6 @@
+org\aysf\controller\UserController.class
+org\aysf\config\SwaggerConfig.class
+org\aysf\UserApplication.class
+org\aysf\config\FeignConfig.class
+org\aysf\feign\AccountFeignClient.class
+org\aysf\service\UserService.class

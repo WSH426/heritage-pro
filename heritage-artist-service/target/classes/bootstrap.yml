@@ -1,0 +1,27 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: heritage-artist-service
+  profiles:
+    active: dev
+
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.217.1:8848
+      config:
+        server-addr: 192.168.217.1:8848
+        file-extension: yaml
+        namespace: public
+        group: DEFAULT_GROUP
+# 日志、MyBatis
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      logic-delete-field: isDelete     # 字段名（实体类属性名）
+      logic-not-delete-value: 0        # 未删除值
+      logic-delete-value: 1            # 已删除值
