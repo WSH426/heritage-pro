@@ -2,7 +2,9 @@ package org.aysf.service;
 
 import org.aysf.entity.UserEntity;
 
+import java.io.Serializable;
 import java.util.List;
+import java.util.Map;
 
 public interface UserService {
     boolean register(UserEntity user);
@@ -25,4 +27,9 @@ public interface UserService {
     long getUserCount();
 
     boolean updateUserByUserId(UserEntity user);
+
+    List<UserEntity> listAllUsers();
+
+    Map<String, Object> listUsersWithPagination(Integer page, Integer size, String username, String phone, Integer roleType);
+
 }

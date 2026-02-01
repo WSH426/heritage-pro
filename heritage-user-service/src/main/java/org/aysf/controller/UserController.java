@@ -276,4 +276,30 @@ public class UserController {
             return ResponseEntity.badRequest().body("更新失败，用户可能不存在");
         }
     }
+
+    @Operation(summary = "分页获取用户列表（支持搜索）", description = "管理员查看用户列表，支持按用户名、手机号、角色类型搜索")
+    @GetMapping("/list")
+    public ResponseEntity<?> listUsers(
+            @RequestParam(defaultValue = "1") @Min(1) Integer page,
+            @RequestParam(defaultValue = "10") @Min(1) Integer size,
+            @RequestParam(required = false) String username,
+            @RequestParam(required = false) String phone,
+            @RequestParam(required = false) Integer roleType) {
+
+        try {
+            Map<String, Object> result = userService.listUsersWithPagination(page, size, username, phone, roleType);
+            return ResponseEntity.ok(Map.of(
+                    "code", 200,
+                    "message", "success",
+                    "data", result
+            ));
+        } catch (Exception e) {
+            log.error("查询用户列表失败", e);
+            return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(Map.of(
+                    "code", 500,
+                    "message", "查询失败: " + e.getMessage()
+            ));
+        }
+    }
+
 }

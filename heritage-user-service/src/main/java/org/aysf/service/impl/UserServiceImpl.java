@@ -1,5 +1,9 @@
 package org.aysf.service.impl;
 
+import com.alibaba.cloud.commons.lang.StringUtils;
+import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.skywalking.apm.toolkit.trace.Trace;
 import org.aysf.dao.UserDao;
@@ -10,9 +14,7 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.Date;
-import java.util.List;
-import java.util.UUID;
+import java.util.*;
 
 @Slf4j
 @Service
@@ -187,5 +189,44 @@ public class UserServiceImpl implements UserService {
             return false;
         }
         return userDao.updateByUserId(user) > 0;
+    }
+
+    @Override
+    public List<UserEntity> listAllUsers() {
+        return userDao.listAll();
+    }
+
+
+    @Override
+    public Map<String, Object> listUsersWithPagination(Integer page, Integer size, String username, String phone, Integer roleType) {
+        // 构建查询条件
+        QueryWrapper<UserEntity> wrapper = new QueryWrapper<>();
+        wrapper.eq("is_delete", 0); // 只查未删除用户
+
+        if (StringUtils.isNotBlank(username)) {
+            wrapper.like("username", username.trim());
+        }
+        if (StringUtils.isNotBlank(phone)) {
+            wrapper.like("phone", phone.trim());
+        }
+        if (roleType != null) {
+            wrapper.eq("role_type", roleType);
+        }
+
+        // 分页对象（MyBatis Plus）
+        Page<UserEntity> pageObj = new Page<>(page, size);
+
+        // 执行分页查询
+        IPage<UserEntity> result = userDao.selectPage(pageObj, wrapper);
+
+        // 封装返回结果
+        Map<String, Object> data = new HashMap<>();
+        data.put("list", result.getRecords());
+        data.put("total", result.getTotal());
+        data.put("pages", result.getPages());
+        data.put("current", result.getCurrent());
+        data.put("size", result.getSize());
+
+        return data;
     }
 }

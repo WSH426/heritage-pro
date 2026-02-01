@@ -1,0 +1,511 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "非遗文化平台 - 前端聚合接口文档",
+    "description": "为 heritage-front 项目提供统一的 API 调用参考",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8085",
+      "description": "非遗核心服务 (heritage & artist)"
+    },
+    {
+      "url": "http://localhost:8086",
+      "description": "用户与资源服务 (user & resource)"
+    }
+  ],
+  "tags": [
+    { "name": "用户管理", "description": "用户注册、登录、信息维护" },
+    { "name": "非遗项目管理", "description": "非遗项目的增删改查" },
+    { "name": "传承人管理", "description": "传承人信息的维护与查询" },
+    { "name": "资源管理", "description": "非遗相关资源（视频、图片等）的管理" }
+  ],
+  "paths": {
+    "/api/users/register": {
+      "post": {
+        "tags": ["用户管理"],
+        "summary": "用户注册",
+        "description": "新用户注册，自动创建关联账户",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                " $ ref": "#/components/schemas/UserEntityRegister"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "注册成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "注册成功",
+                  "data": {
+                    "userId": "U123456789"
+                  }
+                }
+              }
+            }
+          },
+          "207": {
+            "description": "用户注册成功但账户创建失败",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 207,
+                  "message": "用户注册成功，但账户创建失败，请联系客服",
+                  "数据": {
+                    "userId": "U123456789"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "用户名已存在或参数错误"
+          }
+        }
+      }
+    },
+    "/api/users/login": {
+      "post": {
+        "tags": ["用户管理"],
+        "summary": "用户登录",
+        "description": "返回 JWT token 和用户基本信息",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "username": { "type": "string", "example": "testuser" },
+                  "password": { "type": "string", "example": "123456" }
+                },
+                "required": ["username", "password"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "登录成功",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "登录成功",
+                  "data": {
+                    "token": "eyJhbGciOiJIUzI1NiJ9.xxxxx",
+                    "userId": "U123456789",
+                    "username": "testuser",
+                    "roleType": 1,
+                    "roles": ["user"]
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "用户名或密码错误"
+          }
+        }
+      }
+    },
+    "/api/users/id/{id}": {
+      "get": {
+        "tags": ["用户管理"],
+        "summary": "根据数据库ID查询用户",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer", "minimum": 1, "example": 1 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  " $ ref": "#/components/schemas/UserEntity"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "用户不存在"
+          }
+        }
+      }
+    },
+    "/api/users/userId/{userId}": {
+      "get": {
+        "tags": ["用户管理"],
+        "summary": "根据业务ID(userId)查询用户",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "example": "U123456789" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  " $ ref": "#/components/schemas/UserEntity"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "用户不存在"
+          }
+        }
+      }
+    },
+    "/api/heritages": {
+      "get": {
+        "tags": ["非遗项目管理"],
+        "summary": "获取所有非遗项目列表",
+        "responses": {
+          "200": {
+            "description": "成功返回非遗项目列表",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    " $ ref": "#/components/schemas/Heritage"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["非遗项目管理"],
+        "summary": "创建新的非遗项目",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                " $ ref": "#/components/schemas/Heritage"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "成功创建非遗项目",
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": 200,
+                  "message": "非遗项目创建成功"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/heritages/{id}": {
+      "get": {
+        "tags": ["非遗项目管理"],
+        "summary": "根据ID获取非遗项目详情",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer", "minimum": 1, "example": 1 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  " $ ref": "#/components/schemas/Heritage"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "非遗项目不存在或已删除"
+          }
+        }
+      }
+    },
+    "/api/artists": {
+      "get": {
+        "tags": ["传承人管理"],
+        "summary": "分页查询传承人列表",
+        "parameters": [
+          { "name": "heritageId", "in": "query", "schema": { "type": "integer" } },
+          { "name": "userId", "in": "query", "schema": { "type": "string" } },
+          { "name": "pageNum", "in": "query", "schema": { "type": "integer", "default": 1 } },
+          { "name": "pageSize", "in": "query", "schema": { "type": "integer", "default": 10 } }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "list": {
+                          "type": "array",
+                          "items": {
+                            " $ ref": "#/components/schemas/ArtistEntity"
+                          }
+                        },
+                        "total": { "type": "integer" },
+                        "pageNum": { "type": "integer" },
+                        "pageSize": { "type": "integer" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/artists/{id}": {
+      "get": {
+        "tags": ["传承人管理"],
+        "summary": "根据ID获取传承人详情",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer", "minimum": 1, "example": 2 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  " $ ref": "#/components/schemas/ArtistEntity"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "传承人不存在或已删除"
+          }
+        }
+      }
+    },
+    "/api/resources": {
+      "get": {
+        "tags": ["资源管理"],
+        "summary": "分页查询资源列表",
+        "parameters": [
+          { "name": "userId", "in": "query", "schema": { "type": "string" } },
+          { "name": "heritageId", "in": "query", "schema": { "type": "integer" } },
+          { "name": "resourceType", "in": "query", "schema": { "type": "string" } },
+          { "name": "auditStatus", "in": "query", "schema": { "type": "integer", "enum": [0, 1, 2] } },
+          { "name": "shareStatus", "in": "query", "schema": { "type": "integer", "enum": [0, 1] } },
+          { "name": "pageNum", "in": "query", "schema": { "type": "integer", "default": 1 } },
+          { "name": "pageSize", "in": "query", "schema": { "type": "integer", "default": 10 } }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "list": {
+                          "type": "array",
+                          "items": {
+                            " $ ref": "#/components/schemas/Resource"
+                          }
+                        },
+                        "total": { "type": "integer" },
+                        "pageNum": { "type": "integer" },
+                        "pageSize": { "type": "integer" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/resources/{id}": {
+      "get": {
+        "tags": ["资源管理"],
+        "summary": "根据ID获取资源",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功"
+          },
+          "404": {
+            "description": "资源不存在"
+          }
+        }
+      }
+    },
+    "/api/resources/{id}/view": {
+      "post": {
+        "tags": ["资源管理"],
+        "summary": "增加浏览次数",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "+1 成功"
+          },
+          "404": {
+            "description": "资源不存在"
+          }
+        }
+      }
+    },
+    "/api/resources/{id}/download": {
+      "post": {
+        "tags": ["资源管理"],
+        "summary": "增加下载次数",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "+1 成功"
+          },
+          "404": {
+            "description": "资源不存在"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "UserEntityRegister": {
+        "type": "object",
+        "properties": {
+          "username": { "type": "string", "example": "newuser" },
+          "password": { "type": "string", "example": "123456" },
+          "email": { "type": "string", "example": "newuser@example.com" },
+          "phone": { "type": "string", "example": "13800138000" },
+          "roleType": { "type": "integer", "enum": [0, 1, 2], "example": 1 }
+        },
+        "required": ["username", "password"]
+      },
+      "UserEntity": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "example": 1 },
+          "userId": { "type": "string", "example": "U123456789" },
+          "username": { "type": "string", "example": "testuser" },
+          "email": { "type": "string", "example": "test@example.com" },
+          "phone": { "type": "string", "example": "13800138000" },
+          "roleType": { "type": "integer", "enum": [0, 1, 2], "example": 1 },
+          "createTime": { "type": "string", "format": "date-time", "example": "2026-01-19T15:00:00" }
+        }
+      },
+      "Heritage": {
+        "type": "object",
+        "properties": {
+          "heritageId": { "type": "integer", "example": 1 },
+          "heritageName": { "type": "string", "example": "京剧表演" },
+          "heritageType": { "type": "string", "example": "传统戏剧" },
+          "description": { "type": "string", "example": "京剧，又称平剧、京戏等，是中国影响最大的戏曲剧种..." },
+          "province": { "type": "string", "example": "北京市" },
+          "city": { "type": "string", "example": "北京市" },
+          "district": { "type": "string", "example": "东城区" },
+          "status": { "type": "integer", "enum": [0, 1], "example": 1 }
+        }
+      },
+      "ArtistEntity": {
+        "type": "object",
+        "properties": {
+          "artistId": { "type": "integer", "example": 2 },
+          "userId": { "type": "string", "example": "c237f2b07c5a461eaeb1b347b20304e6" },
+          "heritageId": { "type": "integer", "example": 2 },
+          "artistName": { "type": "string", "example": "张三" },
+          "introduction": { "type": "string", "example": "张三是剪纸艺术的代表性传承人..." },
+          "certificateNo": { "type": "string", "example": "ZJ2020002" },
+          "status": { "type": "integer", "enum": [0, 1], "example": 1 },
+          "createTime": { "type": "string", "format": "date-time", "example": "2025-02-02T00:00:00" },
+          "updateTime": { "type": "string", "format": "date-time", "example": "2025-02-02T00:00:00" }
+        }
+      },
+      "Resource": {
+        "type": "object",
+        "properties": {
+          "resourceId": { "type": "integer" },
+          "userId": { "type": "string" },
+          "heritageId": { "type": "integer" },
+          "resourceName": { "type": "string" },
+          "resourceType": { "type": "string" },
+          "fileExtension": { "type": "string" },
+          "fileSize": { "type": "integer" },
+          "cdnUrl": { "type": "string" },
+          "localPath": { "type": "string" },
+          "description": { "type": "string" },
+          "auditStatus": { "type": "integer", "enum": [0, 1, 2] },
+          "shareStatus": { "type": "integer", "enum": [0, 1] },
+          "viewCount": { "type": "integer" },
+          "downloadCount": { "type": "integer" },
+          "createTime": { "type": "string", "format": "date-time" },
+          "updateTime": { "type": "string", "format": "date-time" }
+        }
+      }
+    }
+  }
+}
